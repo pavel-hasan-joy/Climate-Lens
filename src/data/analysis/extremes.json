@@ -9,7 +9,7 @@
       "extremeRainMm": 100,
       "dryDayThresholdMm": 1
     },
-    "analysisTimestamp": "2026-10-03T06:42:39.494Z",
+    "analysisTimestamp": "2026-12-01T20:13:48.112Z",
     "license": "NASA Open Data Policy (Public Domain)",
     "citation": "NASA POWER Daily Point API, NASA Langley Research Center"
   },
@@ -20,18 +20,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 51.9,
-        "maxRecordedTmaxC": 33.8,
-        "totalPeriodRainMm": 702.1
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 10.3,
+        "maxRecordedTmaxC": 32.1,
+        "totalPeriodRainMm": 101.6
       }
     },
     "bandarban": {
@@ -40,18 +40,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 4,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 72.6,
-        "maxRecordedTmaxC": 34.9,
-        "totalPeriodRainMm": 1071.5
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 42,
+        "maxRecordedTmaxC": 33.2,
+        "totalPeriodRainMm": 171.6
       }
     },
     "barguna": {
@@ -60,18 +60,18 @@
       "division": "barisal",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 2,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 90.1,
-        "maxRecordedTmaxC": 32.9,
-        "totalPeriodRainMm": 906.8
+        "longestDrySpellDays": 9,
+        "maxDailyRainMm": 18.2,
+        "maxRecordedTmaxC": 31.6,
+        "totalPeriodRainMm": 151.9
       }
     },
     "barisal": {
@@ -80,18 +80,18 @@
       "division": "barisal",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 58.3,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 753.9
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 8.1,
+        "maxRecordedTmaxC": 31.9,
+        "totalPeriodRainMm": 82.9
       }
     },
     "bhola": {
@@ -100,18 +100,18 @@
       "division": "barisal",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 2,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 85.2,
-        "maxRecordedTmaxC": 33.4,
-        "totalPeriodRainMm": 961.8
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 7.2,
+        "maxRecordedTmaxC": 31.7,
+        "totalPeriodRainMm": 90.9
       }
     },
     "bogra": {
@@ -120,18 +120,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 28.5,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 442.4
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 32,
+        "maxRecordedTmaxC": 33.5,
+        "totalPeriodRainMm": 153.9
       }
     },
     "brahmanbaria": {
@@ -140,18 +140,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 34.6,
-        "maxRecordedTmaxC": 34.7,
-        "totalPeriodRainMm": 543
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 20.4,
+        "maxRecordedTmaxC": 31.8,
+        "totalPeriodRainMm": 141
       }
     },
     "chandpur": {
@@ -160,18 +160,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 58.3,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 753.9
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 8.1,
+        "maxRecordedTmaxC": 31.9,
+        "totalPeriodRainMm": 82.9
       }
     },
     "chapai-nawabganj": {
@@ -180,18 +180,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 32.6,
-        "maxRecordedTmaxC": 33.8,
-        "totalPeriodRainMm": 454.4
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 23,
+        "maxRecordedTmaxC": 32.4,
+        "totalPeriodRainMm": 115.5
       }
     },
     "chittagong": {
@@ -200,18 +200,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 5,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 95,
-        "maxRecordedTmaxC": 34.1,
-        "totalPeriodRainMm": 1033.3
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 13.5,
+        "maxRecordedTmaxC": 33.9,
+        "totalPeriodRainMm": 134.1
       }
     },
     "chuadanga": {
@@ -220,18 +220,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 20.2,
-        "maxRecordedTmaxC": 33.8,
-        "totalPeriodRainMm": 443.7
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 18.4,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 112.4
       }
     },
     "comilla": {
@@ -240,18 +240,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 33.5,
-        "maxRecordedTmaxC": 34.4,
-        "totalPeriodRainMm": 613.5
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 15.6,
+        "maxRecordedTmaxC": 31.9,
+        "totalPeriodRainMm": 132.6
       }
     },
     "cox-s-bazar": {
@@ -260,18 +260,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 6,
-        "extremeRainDays100mm": 3,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 198.8,
-        "maxRecordedTmaxC": 32,
-        "totalPeriodRainMm": 1536.8
+        "heavyRainDays50mm": 0,
+        "extremeRainDays100mm": 0,
+        "longestDrySpellDays": 8,
+        "maxDailyRainMm": 18.9,
+        "maxRecordedTmaxC": 31.2,
+        "totalPeriodRainMm": 166.6
       }
     },
     "dhaka": {
@@ -280,18 +280,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 30.2,
-        "maxRecordedTmaxC": 34.3,
-        "totalPeriodRainMm": 513.4
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 14.6,
+        "maxRecordedTmaxC": 33.9,
+        "totalPeriodRainMm": 118.6
       }
     },
     "dinajpur": {
@@ -300,18 +300,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 34.3,
-        "maxRecordedTmaxC": 34.2,
-        "totalPeriodRainMm": 423.6
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 22.9,
+        "maxRecordedTmaxC": 32,
+        "totalPeriodRainMm": 110.8
       }
     },
     "faridpur": {
@@ -320,18 +320,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 28.8,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 543.1
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 16,
+        "maxRecordedTmaxC": 33.2,
+        "totalPeriodRainMm": 103.9
       }
     },
     "feni": {
@@ -340,18 +340,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 61,
-        "maxRecordedTmaxC": 34.4,
-        "totalPeriodRainMm": 829.1
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 11.3,
+        "maxRecordedTmaxC": 32.3,
+        "totalPeriodRainMm": 117.6
       }
     },
     "gaibandha": {
@@ -360,18 +360,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 40.4,
-        "maxRecordedTmaxC": 34.4,
-        "totalPeriodRainMm": 438.3
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 27.1,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 120.1
       }
     },
     "gazipur": {
@@ -380,18 +380,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 30.7,
-        "maxRecordedTmaxC": 34.8,
-        "totalPeriodRainMm": 531.7
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 15.2,
+        "maxRecordedTmaxC": 34.1,
+        "totalPeriodRainMm": 115
       }
     },
     "gopalganj": {
@@ -400,18 +400,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 41.3,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 611.9
+        "longestDrySpellDays": 11,
+        "maxDailyRainMm": 12.2,
+        "maxRecordedTmaxC": 32.4,
+        "totalPeriodRainMm": 84.7
       }
     },
     "habiganj": {
@@ -420,18 +420,18 @@
       "division": "sylhet",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 38.5,
-        "maxRecordedTmaxC": 35.6,
-        "totalPeriodRainMm": 730.9
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 21.6,
+        "maxRecordedTmaxC": 33.2,
+        "totalPeriodRainMm": 128.7
       }
     },
     "jamalpur": {
@@ -440,18 +440,18 @@
       "division": "mymensingh",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 39.5,
-        "maxRecordedTmaxC": 34.1,
-        "totalPeriodRainMm": 481.3
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 23.6,
+        "maxRecordedTmaxC": 34.4,
+        "totalPeriodRainMm": 119.4
       }
     },
     "jessore": {
@@ -460,18 +460,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 26.2,
-        "maxRecordedTmaxC": 33.6,
-        "totalPeriodRainMm": 519.5
+        "longestDrySpellDays": 11,
+        "maxDailyRainMm": 17.4,
+        "maxRecordedTmaxC": 32.2,
+        "totalPeriodRainMm": 108.6
       }
     },
     "jhalokati": {
@@ -480,18 +480,18 @@
       "division": "barisal",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 51.9,
-        "maxRecordedTmaxC": 33.8,
-        "totalPeriodRainMm": 702.1
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 10.3,
+        "maxRecordedTmaxC": 32.1,
+        "totalPeriodRainMm": 101.6
       }
     },
     "jhenaidah": {
@@ -500,18 +500,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 20.2,
-        "maxRecordedTmaxC": 33.8,
-        "totalPeriodRainMm": 443.7
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 18.4,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 112.4
       }
     },
     "joypurhat": {
@@ -520,18 +520,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 28.5,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 442.4
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 32,
+        "maxRecordedTmaxC": 33.5,
+        "totalPeriodRainMm": 153.9
       }
     },
     "khagrachhari": {
@@ -540,18 +540,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
-        "heatwaveDays36C": 6,
+        "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 59.5,
-        "maxRecordedTmaxC": 37.8,
-        "totalPeriodRainMm": 881.4
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 12.6,
+        "maxRecordedTmaxC": 35.8,
+        "totalPeriodRainMm": 136.3
       }
     },
     "khulna": {
@@ -560,18 +560,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 32,
-        "maxRecordedTmaxC": 33.7,
-        "totalPeriodRainMm": 579.8
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 16.1,
+        "maxRecordedTmaxC": 32.1,
+        "totalPeriodRainMm": 134.5
       }
     },
     "kishoreganj": {
@@ -580,18 +580,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 43.2,
-        "maxRecordedTmaxC": 35,
-        "totalPeriodRainMm": 588.9
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 12.3,
+        "maxRecordedTmaxC": 34.2,
+        "totalPeriodRainMm": 105.5
       }
     },
     "kurigram": {
@@ -600,18 +600,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 71.4,
-        "maxRecordedTmaxC": 34.8,
-        "totalPeriodRainMm": 535
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 18.1,
+        "maxRecordedTmaxC": 31.9,
+        "totalPeriodRainMm": 84.2
       }
     },
     "kushtia": {
@@ -620,18 +620,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 22.1,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 442.1
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 20,
+        "maxRecordedTmaxC": 32.4,
+        "totalPeriodRainMm": 139.2
       }
     },
     "lakshmipur": {
@@ -640,18 +640,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 58.3,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 753.9
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 8.1,
+        "maxRecordedTmaxC": 31.9,
+        "totalPeriodRainMm": 82.9
       }
     },
     "lalmonirhat": {
@@ -660,18 +660,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 71.4,
-        "maxRecordedTmaxC": 34.8,
-        "totalPeriodRainMm": 535
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 18.1,
+        "maxRecordedTmaxC": 31.9,
+        "totalPeriodRainMm": 84.2
       }
     },
     "madaripur": {
@@ -680,18 +680,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 41.3,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 611.9
+        "longestDrySpellDays": 11,
+        "maxDailyRainMm": 12.2,
+        "maxRecordedTmaxC": 32.4,
+        "totalPeriodRainMm": 84.7
       }
     },
     "magura": {
@@ -700,18 +700,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 25.7,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 492.4
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 15.6,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 115.8
       }
     },
     "manikganj": {
@@ -720,18 +720,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 30.2,
-        "maxRecordedTmaxC": 34.3,
-        "totalPeriodRainMm": 513.4
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 14.6,
+        "maxRecordedTmaxC": 33.9,
+        "totalPeriodRainMm": 118.6
       }
     },
     "maulvibazar": {
@@ -740,18 +740,18 @@
       "division": "sylhet",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 38.8,
-        "maxRecordedTmaxC": 35.4,
-        "totalPeriodRainMm": 717.3
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 23.1,
+        "maxRecordedTmaxC": 33.2,
+        "totalPeriodRainMm": 127.4
       }
     },
     "meherpur": {
@@ -760,18 +760,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 22.1,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 442.1
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 20,
+        "maxRecordedTmaxC": 32.4,
+        "totalPeriodRainMm": 139.2
       }
     },
     "munshiganj": {
@@ -780,18 +780,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 4,
-        "maxDailyRainMm": 29.7,
-        "maxRecordedTmaxC": 34.3,
-        "totalPeriodRainMm": 590.2
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 13.2,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 102.3
       }
     },
     "mymensingh": {
@@ -800,18 +800,18 @@
       "division": "mymensingh",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 43.2,
-        "maxRecordedTmaxC": 35,
-        "totalPeriodRainMm": 588.9
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 12.3,
+        "maxRecordedTmaxC": 34.2,
+        "totalPeriodRainMm": 105.5
       }
     },
     "naogaon": {
@@ -820,18 +820,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 23.2,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 429.2
+        "longestDrySpellDays": 11,
+        "maxDailyRainMm": 28.6,
+        "maxRecordedTmaxC": 32.1,
+        "totalPeriodRainMm": 150.9
       }
     },
     "narail": {
@@ -840,18 +840,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 26.2,
-        "maxRecordedTmaxC": 33.6,
-        "totalPeriodRainMm": 519.5
+        "longestDrySpellDays": 11,
+        "maxDailyRainMm": 17.4,
+        "maxRecordedTmaxC": 32.2,
+        "totalPeriodRainMm": 108.6
       }
     },
     "narayanganj": {
@@ -860,18 +860,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 4,
-        "maxDailyRainMm": 29.7,
-        "maxRecordedTmaxC": 34.3,
-        "totalPeriodRainMm": 590.2
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 13.2,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 102.3
       }
     },
     "narsingdi": {
@@ -880,18 +880,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 30.7,
-        "maxRecordedTmaxC": 34.8,
-        "totalPeriodRainMm": 531.7
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 15.2,
+        "maxRecordedTmaxC": 34.1,
+        "totalPeriodRainMm": 115
       }
     },
     "natore": {
@@ -900,18 +900,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 24.7,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 482.9
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 24,
+        "maxRecordedTmaxC": 33.6,
+        "totalPeriodRainMm": 157.2
       }
     },
     "netrakona": {
@@ -920,18 +920,18 @@
       "division": "mymensingh",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 62.4,
-        "maxRecordedTmaxC": 34.1,
-        "totalPeriodRainMm": 650.2
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 17.5,
+        "maxRecordedTmaxC": 34.8,
+        "totalPeriodRainMm": 102.6
       }
     },
     "nilphamari": {
@@ -940,18 +940,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 63.5,
-        "maxRecordedTmaxC": 34.7,
-        "totalPeriodRainMm": 518.4
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 13.9,
+        "maxRecordedTmaxC": 31.8,
+        "totalPeriodRainMm": 81.8
       }
     },
     "noakhali": {
@@ -960,18 +960,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 5,
-        "extremeRainDays100mm": 1,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 102,
-        "maxRecordedTmaxC": 33.1,
-        "totalPeriodRainMm": 1063
+        "heavyRainDays50mm": 0,
+        "extremeRainDays100mm": 0,
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 10,
+        "maxRecordedTmaxC": 31.5,
+        "totalPeriodRainMm": 117
       }
     },
     "pabna": {
@@ -980,18 +980,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 24.5,
-        "maxRecordedTmaxC": 34.1,
-        "totalPeriodRainMm": 488
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 17.9,
+        "maxRecordedTmaxC": 33.4,
+        "totalPeriodRainMm": 143.3
       }
     },
     "panchagarh": {
@@ -1000,18 +1000,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 75.9,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 635.6
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 13.3,
+        "maxRecordedTmaxC": 32.2,
+        "totalPeriodRainMm": 84.1
       }
     },
     "patuakhali": {
@@ -1020,18 +1020,18 @@
       "division": "barisal",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 5,
-        "extremeRainDays100mm": 1,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 183.9,
-        "maxRecordedTmaxC": 32.5,
-        "totalPeriodRainMm": 1335.7
+        "heavyRainDays50mm": 0,
+        "extremeRainDays100mm": 0,
+        "longestDrySpellDays": 8,
+        "maxDailyRainMm": 13.7,
+        "maxRecordedTmaxC": 31,
+        "totalPeriodRainMm": 150.7
       }
     },
     "pirojpur": {
@@ -1040,18 +1040,18 @@
       "division": "barisal",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 3,
-        "maxDailyRainMm": 51.9,
-        "maxRecordedTmaxC": 33.8,
-        "totalPeriodRainMm": 702.1
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 10.3,
+        "maxRecordedTmaxC": 32.1,
+        "totalPeriodRainMm": 101.6
       }
     },
     "rajbari": {
@@ -1060,18 +1060,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 25.7,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 492.4
+        "longestDrySpellDays": 12,
+        "maxDailyRainMm": 15.6,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 115.8
       }
     },
     "rajshahi": {
@@ -1080,18 +1080,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 31.2,
-        "maxRecordedTmaxC": 33.8,
-        "totalPeriodRainMm": 461.1
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 29.6,
+        "maxRecordedTmaxC": 32.2,
+        "totalPeriodRainMm": 160.9
       }
     },
     "rangamati": {
@@ -1100,18 +1100,18 @@
       "division": "chittagong",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 41.8,
-        "maxRecordedTmaxC": 35,
-        "totalPeriodRainMm": 757.9
+        "longestDrySpellDays": 7,
+        "maxDailyRainMm": 43.5,
+        "maxRecordedTmaxC": 33.1,
+        "totalPeriodRainMm": 172.2
       }
     },
     "rangpur": {
@@ -1120,18 +1120,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 40.4,
-        "maxRecordedTmaxC": 34.4,
-        "totalPeriodRainMm": 438.3
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 27.1,
+        "maxRecordedTmaxC": 32.8,
+        "totalPeriodRainMm": 120.1
       }
     },
     "satkhira": {
@@ -1140,18 +1140,18 @@
       "division": "khulna",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 32,
-        "maxRecordedTmaxC": 33.7,
-        "totalPeriodRainMm": 579.8
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 16.1,
+        "maxRecordedTmaxC": 32.1,
+        "totalPeriodRainMm": 134.5
       }
     },
     "shariatpur": {
@@ -1160,18 +1160,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 58.3,
-        "maxRecordedTmaxC": 33.9,
-        "totalPeriodRainMm": 753.9
+        "longestDrySpellDays": 10,
+        "maxDailyRainMm": 8.1,
+        "maxRecordedTmaxC": 31.9,
+        "totalPeriodRainMm": 82.9
       }
     },
     "sherpur": {
@@ -1180,18 +1180,18 @@
       "division": "mymensingh",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 39.5,
-        "maxRecordedTmaxC": 34.1,
-        "totalPeriodRainMm": 481.3
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 23.6,
+        "maxRecordedTmaxC": 34.4,
+        "totalPeriodRainMm": 119.4
       }
     },
     "sirajganj": {
@@ -1200,18 +1200,18 @@
       "division": "rajshahi",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 24.7,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 482.9
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 24,
+        "maxRecordedTmaxC": 33.6,
+        "totalPeriodRainMm": 157.2
       }
     },
     "sunamganj": {
@@ -1220,18 +1220,18 @@
       "division": "sylhet",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 83,
-        "maxRecordedTmaxC": 33.4,
-        "totalPeriodRainMm": 913.3
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 14.3,
+        "maxRecordedTmaxC": 34,
+        "totalPeriodRainMm": 109.2
       }
     },
     "sylhet": {
@@ -1240,18 +1240,18 @@
       "division": "sylhet",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 3,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 1,
-        "maxDailyRainMm": 85.5,
-        "maxRecordedTmaxC": 34,
-        "totalPeriodRainMm": 949.4
+        "longestDrySpellDays": 17,
+        "maxDailyRainMm": 13.7,
+        "maxRecordedTmaxC": 34.4,
+        "totalPeriodRainMm": 105
       }
     },
     "tangail": {
@@ -1260,18 +1260,18 @@
       "division": "dhaka",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
         "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 0,
-        "maxDailyRainMm": 31.7,
-        "maxRecordedTmaxC": 34.5,
-        "totalPeriodRainMm": 500.6
+        "longestDrySpellDays": 18,
+        "maxDailyRainMm": 17.1,
+        "maxRecordedTmaxC": 33.8,
+        "totalPeriodRainMm": 117.9
       }
     },
     "thakurgaon": {
@@ -1280,18 +1280,18 @@
       "division": "rangpur",
       "observationDays": 60,
       "recentPeriod": {
-        "start": "20260727",
-        "end": "20260924"
+        "start": "20260930",
+        "end": "20261128"
       },
       "indicators": {
         "heatwaveDays36C": 0,
         "heatwaveDays38C": 0,
-        "heavyRainDays50mm": 1,
+        "heavyRainDays50mm": 0,
         "extremeRainDays100mm": 0,
-        "longestDrySpellDays": 2,
-        "maxDailyRainMm": 53.3,
-        "maxRecordedTmaxC": 34.6,
-        "totalPeriodRainMm": 454.6
+        "longestDrySpellDays": 11,
+        "maxDailyRainMm": 10.1,
+        "maxRecordedTmaxC": 32.2,
+        "totalPeriodRainMm": 63.2
       }
     }
   }

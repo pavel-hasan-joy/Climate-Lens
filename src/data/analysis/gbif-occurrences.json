@@ -2,12 +2,12 @@
   "metadata": {
     "source": "GBIF (Global Biodiversity Information Facility)",
     "sourceUrl": "https://api.gbif.org/v1",
-    "fetchedAt": "2026-10-03T06:42:39.525Z",
+    "fetchedAt": "2026-12-01T20:13:48.150Z",
     "country": "BD",
     "license": "CC-BY 4.0 / CC0 1.0 (GBIF Secretariat)",
     "citation": "GBIF.org Occurrence Download https://doi.org/10.15468/dl.gbif (derived via API search)",
     "observerEffortNotice": "CRITICAL: Occurrence counts reflect observer effort and recording activity, NOT biological abundance or population trends. These records document where and when individuals were observed.",
-    "totalRecords": 1056
+    "totalRecords": 1164
   },
   "species": {
     "bengal_tiger": {
@@ -120,11 +120,11 @@
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
         {
-          "gbifId": 4152820716,
+          "gbifId": 6196260755,
           "year": 2022,
           "month": 1,
-          "lat": 22.25,
-          "lon": 89.24,
+          "lat": 22.2504,
+          "lon": 89.2419,
           "district": "satkhira",
           "basisOfRecord": "PRESERVED_SPECIMEN",
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
@@ -160,7 +160,7 @@
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
         {
-          "gbifId": 3351568074,
+          "gbifId": 3969280878,
           "year": 2015,
           "month": 12,
           "lat": null,
@@ -170,7 +170,7 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
-          "gbifId": 3818375607,
+          "gbifId": 4013334711,
           "year": 2015,
           "month": 12,
           "lat": null,
@@ -217,36 +217,49 @@
       "bn": "গাঙ্গেয় শুশুক",
       "scientificName": "Platanista gangetica",
       "gbifUsageKey": 2440764,
-      "totalRecords": 48,
+      "totalRecords": 71,
       "byYear": {
         "1968": 1,
         "1969": 6,
         "1970": 14,
+        "2001": 1,
         "2009": 1,
         "2012": 1,
         "2013": 3,
         "2014": 2,
-        "2015": 1,
+        "2015": 2,
         "2016": 1,
+        "2018": 1,
         "2019": 1,
         "2020": 5,
-        "2021": 1,
+        "2021": 4,
         "2022": 1,
-        "2023": 3,
-        "2024": 1,
-        "2025": 2,
-        "2026": 2
+        "2023": 8,
+        "2024": 4,
+        "2025": 4,
+        "2026": 9
       },
       "byDistrict": {
         "bagerhat": 5,
+        "bay_of_bengal_coastal": 2,
+        "barguna": 1,
         "khulna": 8,
+        "rajbari": 4,
+        "shariatpur": 1,
+        "jhenaidah": 1,
+        "gaibandha": 2,
         "gazipur": 1,
-        "munshiganj": 1,
+        "narail": 1,
+        "magura": 3,
+        "faridpur": 3,
+        "munshiganj": 2,
+        "sirajganj": 1,
+        "unknown": 24,
+        "kurigram": 1,
         "chittagong": 6,
+        "manikganj": 1,
         "dhaka": 3,
-        "satkhira": 1,
-        "unknown": 22,
-        "bay_of_bengal_coastal": 1
+        "satkhira": 1
       },
       "earliestRecord": 1968,
       "latestRecord": 2026,
@@ -262,12 +275,82 @@
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
         {
+          "gbifId": 6601911309,
+          "year": 2026,
+          "month": 6,
+          "lat": 22.2718,
+          "lon": 91.8176,
+          "district": "bay_of_bengal_coastal",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "8a863029-f435-446a-821e-275f4f641165"
+        },
+        {
+          "gbifId": 6906831327,
+          "year": 2026,
+          "month": 8,
+          "lat": 22.4007,
+          "lon": 90.1903,
+          "district": "barguna",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
           "gbifId": 6550808972,
           "year": 2026,
           "month": 9,
           "lat": 22.4372,
           "lon": 89.413,
           "district": "khulna",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907218636,
+          "year": 2026,
+          "month": 10,
+          "lat": 23.7068,
+          "lon": 89.756,
+          "district": "rajbari",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907280702,
+          "year": 2026,
+          "month": 10,
+          "lat": 23.6497,
+          "lon": 89.7265,
+          "district": "rajbari",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907273867,
+          "year": 2026,
+          "month": 11,
+          "lat": 23.1214,
+          "lon": 90.3861,
+          "district": "shariatpur",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907533383,
+          "year": 2026,
+          "month": 11,
+          "lat": 23.6689,
+          "lon": 89.324,
+          "district": "jhenaidah",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907736599,
+          "year": 2026,
+          "month": 11,
+          "lat": 25.4736,
+          "lon": 89.6245,
+          "district": "gaibandha",
           "basisOfRecord": "HUMAN_OBSERVATION",
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
@@ -292,6 +375,56 @@
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
         {
+          "gbifId": 6885974444,
+          "year": 2025,
+          "month": 3,
+          "lat": 23.1762,
+          "lon": 89.4467,
+          "district": "narail",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907348597,
+          "year": 2025,
+          "month": 7,
+          "lat": 23.6369,
+          "lon": 89.3989,
+          "district": "magura",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907754750,
+          "year": 2024,
+          "month": 1,
+          "lat": 23.3253,
+          "lon": 89.6642,
+          "district": "faridpur",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6906758600,
+          "year": 2024,
+          "month": 5,
+          "lat": 23.3224,
+          "lon": 89.6942,
+          "district": "faridpur",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907727416,
+          "year": 2024,
+          "month": 5,
+          "lat": 23.2984,
+          "lon": 89.6391,
+          "district": "magura",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
           "gbifId": 6470583084,
           "year": 2024,
           "month": 8,
@@ -302,12 +435,62 @@
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
         {
+          "gbifId": 6906988891,
+          "year": 2023,
+          "month": 7,
+          "lat": 23.5259,
+          "lon": 90.4636,
+          "district": "munshiganj",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907355596,
+          "year": 2023,
+          "month": 7,
+          "lat": 23.7427,
+          "lon": 89.7356,
+          "district": "rajbari",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907094911,
+          "year": 2023,
+          "month": 8,
+          "lat": 24.7594,
+          "lon": 89.7023,
+          "district": "sirajganj",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
           "gbifId": 4430785785,
           "year": 2023,
           "month": 10,
           "lat": 22.1209,
           "lon": 89.7777,
           "district": "bagerhat",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907033776,
+          "year": 2023,
+          "month": 11,
+          "lat": 23.7388,
+          "lon": 89.7566,
+          "district": "rajbari",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907563726,
+          "year": 2023,
+          "month": 11,
+          "lat": 23.2761,
+          "lon": 90.6648,
+          "district": "unknown",
           "basisOfRecord": "HUMAN_OBSERVATION",
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
@@ -342,6 +525,36 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
+          "gbifId": 6907093770,
+          "year": 2021,
+          "month": 4,
+          "lat": 23.2747,
+          "lon": 89.7351,
+          "district": "faridpur",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6907434698,
+          "year": 2021,
+          "month": 6,
+          "lat": 25.4381,
+          "lon": 89.6165,
+          "district": "gaibandha",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6906919867,
+          "year": 2021,
+          "month": 9,
+          "lat": 25.7335,
+          "lon": 89.5337,
+          "district": "kurigram",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
           "gbifId": 3969165804,
           "year": 2021,
           "month": 10,
@@ -350,206 +563,6 @@
           "district": "chittagong",
           "basisOfRecord": "PRESERVED_SPECIMEN",
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
-        },
-        {
-          "gbifId": 3349527539,
-          "year": 2020,
-          "month": 5,
-          "lat": 22.44,
-          "lon": 91.86,
-          "district": "chittagong",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
-        },
-        {
-          "gbifId": 3351131518,
-          "year": 2020,
-          "month": 5,
-          "lat": 22.44,
-          "lon": 91.86,
-          "district": "chittagong",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
-        },
-        {
-          "gbifId": 3351947969,
-          "year": 2020,
-          "month": 5,
-          "lat": 22.44,
-          "lon": 91.86,
-          "district": "chittagong",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
-        },
-        {
-          "gbifId": 5861464275,
-          "year": 2020,
-          "month": 5,
-          "lat": 22.44,
-          "lon": 91.86,
-          "district": "chittagong",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c"
-        },
-        {
-          "gbifId": 5863214835,
-          "year": 2020,
-          "month": 5,
-          "lat": 22.44,
-          "lon": 91.86,
-          "district": "chittagong",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "040c5662-da76-4782-a48e-cdea1892d14c"
-        },
-        {
-          "gbifId": 3337892417,
-          "year": 2019,
-          "month": 1,
-          "lat": 22.22,
-          "lon": 89.6657,
-          "district": "bagerhat",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 4039271558,
-          "year": 2016,
-          "month": 7,
-          "lat": 22.4484,
-          "lon": 89.4263,
-          "district": "khulna",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 4153689597,
-          "year": 2015,
-          "month": 3,
-          "lat": 21.9591,
-          "lon": 89.5565,
-          "district": "bagerhat",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 3044554180,
-          "year": 2014,
-          "month": 6,
-          "lat": 22.4269,
-          "lon": 89.5039,
-          "district": "khulna",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 3044601232,
-          "year": 2014,
-          "month": 6,
-          "lat": 22.4412,
-          "lon": 89.473,
-          "district": "khulna",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 2813934481,
-          "year": 2013,
-          "month": 4,
-          "lat": 23.6855,
-          "lon": 90.3367,
-          "district": "dhaka",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 5857387633,
-          "year": 2013,
-          "month": 9,
-          "lat": 23.72,
-          "lon": 90.44,
-          "district": "dhaka",
-          "basisOfRecord": "MATERIAL_CITATION",
-          "datasetKey": "db5e874b-3e69-4380-bd61-f4cf5237e0f5"
-        },
-        {
-          "gbifId": 5088077614,
-          "year": 2013,
-          "month": 11,
-          "lat": 23.705,
-          "lon": 90.383,
-          "district": "dhaka",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 2860161652,
-          "year": 2012,
-          "month": 4,
-          "lat": 21.8596,
-          "lon": 89.0589,
-          "district": "satkhira",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 4607530446,
-          "year": 2009,
-          "month": 12,
-          "lat": 21.9669,
-          "lon": 89.4997,
-          "district": "khulna",
-          "basisOfRecord": "HUMAN_OBSERVATION",
-          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
-        },
-        {
-          "gbifId": 1321233565,
-          "year": 1970,
-          "month": 1,
-          "lat": null,
-          "lon": null,
-          "district": "unknown",
-          "basisOfRecord": "PRESERVED_SPECIMEN",
-          "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d"
-        },
-        {
-          "gbifId": 1321834479,
-          "year": 1970,
-          "month": 1,
-          "lat": null,
-          "lon": null,
-          "district": "unknown",
-          "basisOfRecord": "PRESERVED_SPECIMEN",
-          "datasetKey": "821cc27a-e3bb-4bc5-ac34-89ada245069d"
-        },
-        {
-          "gbifId": 3325090675,
-          "year": 1970,
-          "month": 1,
-          "lat": null,
-          "lon": null,
-          "district": "unknown",
-          "basisOfRecord": "PRESERVED_SPECIMEN",
-          "datasetKey": "84a4404a-f762-11e1-a439-00145eb45e9a"
-        },
-        {
-          "gbifId": 3325090676,
-          "year": 1970,
-          "month": 1,
-          "lat": null,
-          "lon": null,
-          "district": "unknown",
-          "basisOfRecord": "PRESERVED_SPECIMEN",
-          "datasetKey": "84a4404a-f762-11e1-a439-00145eb45e9a"
-        },
-        {
-          "gbifId": 3325090677,
-          "year": 1970,
-          "month": 1,
-          "lat": null,
-          "lon": null,
-          "district": "unknown",
-          "basisOfRecord": "PRESERVED_SPECIMEN",
-          "datasetKey": "84a4404a-f762-11e1-a439-00145eb45e9a"
         }
       ]
     },
@@ -559,20 +572,20 @@
       "bn": "ইরাবতী ডলফিন",
       "scientificName": "Orcaella brevirostris",
       "gbifUsageKey": 2440460,
-      "totalRecords": 296,
+      "totalRecords": 379,
       "byYear": {
         "2010": 1,
         "2013": 5,
         "2016": 1,
         "2017": 2,
         "2021": 1,
-        "2023": 284,
+        "2023": 367,
         "2025": 1
       },
       "byDistrict": {
         "khulna": 2,
-        "bay_of_bengal_coastal": 145,
-        "satkhira": 140,
+        "bay_of_bengal_coastal": 195,
+        "satkhira": 173,
         "bhola": 1,
         "patuakhali": 2,
         "bagerhat": 6
@@ -888,7 +901,7 @@
       "bn": "ইলিশ",
       "scientificName": "Tenualosa ilisha",
       "gbifUsageKey": 2413382,
-      "totalRecords": 677,
+      "totalRecords": 678,
       "byYear": {
         "1965": 1,
         "1968": 1,
@@ -907,9 +920,11 @@
         "2021": 402,
         "2022": 4,
         "2023": 83,
-        "2025": 4
+        "2025": 4,
+        "2026": 1
       },
       "byDistrict": {
+        "jessore": 2,
         "kushtia": 1,
         "jamalpur": 2,
         "pabna": 1,
@@ -934,14 +949,23 @@
         "sunamganj": 1,
         "barisal": 2,
         "dhaka": 16,
-        "jessore": 1,
         "cox-s-bazar": 1,
         "munshiganj": 1,
         "chandpur": 1
       },
       "earliestRecord": 1965,
-      "latestRecord": 2025,
+      "latestRecord": 2026,
       "sampleRecords": [
+        {
+          "gbifId": 6919367457,
+          "year": 2026,
+          "month": 9,
+          "lat": 23.1693,
+          "lon": 89.1692,
+          "district": "jessore",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
         {
           "gbifId": 6399749470,
           "year": 2025,
@@ -1023,6 +1047,16 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
+          "gbifId": 6189976292,
+          "year": 2023,
+          "month": 9,
+          "lat": 20.8617,
+          "lon": 92.3145,
+          "district": "bay_of_bengal_coastal",
+          "basisOfRecord": "MATERIAL_SAMPLE",
+          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
+        },
+        {
           "gbifId": 6190385170,
           "year": 2023,
           "month": 9,
@@ -1033,7 +1067,7 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
-          "gbifId": 6190395339,
+          "gbifId": 6190454562,
           "year": 2023,
           "month": 9,
           "lat": 20.8617,
@@ -1063,16 +1097,6 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
-          "gbifId": 6190495967,
-          "year": 2023,
-          "month": 9,
-          "lat": 20.8617,
-          "lon": 92.3145,
-          "district": "bay_of_bengal_coastal",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
-        },
-        {
           "gbifId": 6190606598,
           "year": 2023,
           "month": 9,
@@ -1083,7 +1107,7 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
-          "gbifId": 6190962227,
+          "gbifId": 6190638832,
           "year": 2023,
           "month": 9,
           "lat": 20.8617,
@@ -1093,17 +1117,7 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
-          "gbifId": 6190972116,
-          "year": 2023,
-          "month": 9,
-          "lat": 20.8617,
-          "lon": 92.3145,
-          "district": "bay_of_bengal_coastal",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
-        },
-        {
-          "gbifId": 6190982731,
+          "gbifId": 6191212104,
           "year": 2023,
           "month": 9,
           "lat": 20.8617,
@@ -1153,7 +1167,7 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
-          "gbifId": 6191404383,
+          "gbifId": 6191406868,
           "year": 2023,
           "month": 9,
           "lat": 20.8617,
@@ -1203,6 +1217,16 @@
           "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
         },
         {
+          "gbifId": 6191515273,
+          "year": 2023,
+          "month": 9,
+          "lat": 20.8617,
+          "lon": 92.3145,
+          "district": "bay_of_bengal_coastal",
+          "basisOfRecord": "MATERIAL_SAMPLE",
+          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
+        },
+        {
           "gbifId": 6191528575,
           "year": 2023,
           "month": 9,
@@ -1224,16 +1248,6 @@
         },
         {
           "gbifId": 6191542997,
-          "year": 2023,
-          "month": 9,
-          "lat": 20.8617,
-          "lon": 92.3145,
-          "district": "bay_of_bengal_coastal",
-          "basisOfRecord": "MATERIAL_SAMPLE",
-          "datasetKey": "d8cd16ba-bb74-4420-821e-083f2bac17c2"
-        },
-        {
-          "gbifId": 6191555137,
           "year": 2023,
           "month": 9,
           "lat": 20.8617,
@@ -1334,7 +1348,7 @@
       "bn": "মেছো বিড়াল",
       "scientificName": "Prionailurus viverrinus",
       "gbifUsageKey": 2434899,
-      "totalRecords": 12,
+      "totalRecords": 13,
       "byYear": {
         "2011": 1,
         "2018": 1,
@@ -1343,10 +1357,11 @@
         "2022": 2,
         "2024": 1,
         "2025": 1,
-        "2026": 1
+        "2026": 2
       },
       "byDistrict": {
         "bay_of_bengal_coastal": 1,
+        "netrakona": 1,
         "maulvibazar": 4,
         "chittagong": 1,
         "munshiganj": 1,
@@ -1365,6 +1380,16 @@
           "lat": 21.8263,
           "lon": 89.9046,
           "district": "bay_of_bengal_coastal",
+          "basisOfRecord": "HUMAN_OBSERVATION",
+          "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+        },
+        {
+          "gbifId": 6567513544,
+          "year": 2026,
+          "month": 9,
+          "lat": 24.9714,
+          "lon": 90.6364,
+          "district": "netrakona",
           "basisOfRecord": "HUMAN_OBSERVATION",
           "datasetKey": "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
         },
@@ -1482,39 +1507,46 @@
     }
   },
   "districtCounts": {
-    "bay_of_bengal_coastal": 328,
+    "bay_of_bengal_coastal": 379,
     "bagerhat": 100,
     "khulna": 15,
-    "satkhira": 142,
-    "unknown": 155,
+    "satkhira": 175,
+    "unknown": 157,
+    "barguna": 2,
+    "rajbari": 84,
+    "shariatpur": 1,
+    "jhenaidah": 1,
+    "gaibandha": 3,
     "gazipur": 2,
-    "munshiganj": 3,
+    "narail": 1,
+    "magura": 3,
+    "faridpur": 3,
+    "munshiganj": 4,
+    "sirajganj": 2,
+    "kurigram": 3,
     "chittagong": 7,
+    "manikganj": 1,
     "dhaka": 20,
     "bhola": 4,
     "patuakhali": 5,
+    "jessore": 2,
     "kushtia": 1,
     "jamalpur": 2,
     "pabna": 1,
-    "barguna": 1,
-    "rajbari": 80,
     "chapai-nawabganj": 80,
     "sylhet": 81,
     "tangail": 1,
     "rajshahi": 3,
-    "kurigram": 2,
-    "gaibandha": 1,
-    "sirajganj": 1,
     "bogra": 1,
     "kishoreganj": 1,
     "maulvibazar": 7,
     "sunamganj": 1,
     "barisal": 2,
-    "jessore": 1,
     "cox-s-bazar": 2,
     "chandpur": 1,
     "bandarban": 1,
     "rangamati": 3,
+    "netrakona": 1,
     "narayanganj": 1
   },
   "yearCounts": {
@@ -1525,6 +1557,7 @@
     "1977": 6,
     "1978": 1,
     "1999": 1,
+    "2001": 1,
     "2005": 2,
     "2008": 2,
     "2009": 1,
@@ -1533,29 +1566,29 @@
     "2012": 4,
     "2013": 10,
     "2014": 8,
-    "2015": 15,
+    "2015": 16,
     "2016": 6,
     "2017": 26,
-    "2018": 7,
+    "2018": 8,
     "2019": 11,
     "2020": 87,
-    "2021": 407,
+    "2021": 410,
     "2022": 9,
-    "2023": 374,
-    "2024": 3,
-    "2025": 9,
-    "2026": 5
+    "2023": 462,
+    "2024": 6,
+    "2025": 11,
+    "2026": 14
   },
   "datasetCitations": [
     "https://www.gbif.org/dataset/50c9509d-22c7-4a22-a47d-8c48425ef4a7",
     "https://www.gbif.org/dataset/d8cd16ba-bb74-4420-821e-083f2bac17c2",
+    "https://www.gbif.org/dataset/8a863029-f435-446a-821e-275f4f641165",
     "https://www.gbif.org/dataset/040c5662-da76-4782-a48e-cdea1892d14c",
     "https://www.gbif.org/dataset/db5e874b-3e69-4380-bd61-f4cf5237e0f5",
     "https://www.gbif.org/dataset/821cc27a-e3bb-4bc5-ac34-89ada245069d",
     "https://www.gbif.org/dataset/84a4404a-f762-11e1-a439-00145eb45e9a",
     "https://www.gbif.org/dataset/bb5b30b4-827e-4d5e-a86a-825d65cb6583",
     "https://www.gbif.org/dataset/701b3ecf-3c35-4373-81cc-a570d3be7368",
-    "https://www.gbif.org/dataset/8a863029-f435-446a-821e-275f4f641165",
     "https://www.gbif.org/dataset/d499aef2-b1d9-4890-aeb3-5f0d1237b513",
     "https://www.gbif.org/dataset/59825263-9f89-43a9-8f22-c22a6a53b8fc",
     "https://www.gbif.org/dataset/4caf2040-83ad-4fa7-ba13-005bced721eb",

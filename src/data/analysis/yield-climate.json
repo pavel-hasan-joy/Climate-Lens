@@ -3,7 +3,7 @@
     "source": "World Bank Open Data (FAOSTAT) & BBS Yearbook of Agricultural Statistics",
     "sourceUrl": "http://api.worldbank.org/v2/country/BGD/indicator/AG.YLD.CREL.KG",
     "bbsSource": "Bangladesh Bureau of Statistics (BBS) 45 Years Agriculture Statistics of Major Crops",
-    "fetchedAt": "2026-10-03T06:43:05.773Z",
+    "fetchedAt": "2026-12-01T20:14:03.442Z",
     "coverageYears": "2001–2024",
     "spatialLevel": "National (Bangladesh total)",
     "spatialNotice": "DISCLOSURE: Only national-level rice yield data is officially and openly available. District-level digital time-series is not published via open APIs by BBS or DAE. District yields are NOT fabricated.",

@@ -2,8 +2,8 @@
   "metadata": {
     "source": "NASA POWER (power.larc.nasa.gov) — PRECTOTCORR, T2M_MAX, GWETROOT",
     "sourceUrl": "https://power.larc.nasa.gov/api/temporal/monthly/point",
-    "fetchedAt": "2026-09-27",
-    "analysisTimestamp": "2026-10-03T06:42:39.494Z",
+    "fetchedAt": "2026-12-01",
+    "analysisTimestamp": "2026-12-01T20:13:48.112Z",
     "baselinePeriod": "2001–2010",
     "analysisPeriod": "2001–2025",
     "totalDistricts": 64,
@@ -36,10 +36,10 @@
           "baseline2001_2010": {
             "mean": 1222.46,
             "latestYearAnomaly": 851.14,
-            "recent12MoAnomaly": -698.46,
-            "recent12MoPctAnomaly": -57.14
+            "recent12MoAnomaly": 398.04,
+            "recent12MoPctAnomaly": 32.56
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 892.6,
           "historicalMax": 3515.8,
           "historicalMean": 1705.06
@@ -58,10 +58,10 @@
           "baseline2001_2010": {
             "mean": 1709.26,
             "latestYearAnomaly": 1303.54,
-            "recent12MoAnomaly": 966.44,
-            "recent12MoPctAnomaly": 56.54
+            "recent12MoAnomaly": 873.34,
+            "recent12MoPctAnomaly": 51.09
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 1374.4,
           "historicalMax": 5083.7,
           "historicalMean": 2432.21
@@ -80,8 +80,8 @@
           "baseline2001_2010": {
             "mean": 39.75,
             "latestYearAnomaly": -0.75,
-            "recent12MoAnomaly": -11.21,
-            "recent12MoPctAnomaly": -28.2
+            "recent12MoAnomaly": -6.99,
+            "recent12MoPctAnomaly": -17.59
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.47,
@@ -102,10 +102,10 @@
           "baseline2001_2010": {
             "mean": 72.29,
             "latestYearAnomaly": 4.79,
-            "recent12MoAnomaly": 5.04,
-            "recent12MoPctAnomaly": 6.97
+            "recent12MoAnomaly": 4.46,
+            "recent12MoPctAnomaly": 6.17
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 68.08,
           "historicalMax": 85.5,
           "historicalMean": 75.16
@@ -131,10 +131,10 @@
           "baseline2001_2010": {
             "mean": 1326.79,
             "latestYearAnomaly": 1258.71,
-            "recent12MoAnomaly": -841.89,
-            "recent12MoPctAnomaly": -63.45
+            "recent12MoAnomaly": 860.01,
+            "recent12MoPctAnomaly": 64.82
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 48,
           "historicalMin": 616.4,
           "historicalMax": 4783.9,
           "historicalMean": 2283.51
@@ -153,8 +153,8 @@
           "baseline2001_2010": {
             "mean": 1815.85,
             "latestYearAnomaly": 1838.05,
-            "recent12MoAnomaly": 1830.45,
-            "recent12MoPctAnomaly": 100.8
+            "recent12MoAnomaly": 1730.15,
+            "recent12MoPctAnomaly": 95.28
           },
           "recent12MoPercentile": 68,
           "historicalMin": 843.4,
@@ -175,8 +175,8 @@
           "baseline2001_2010": {
             "mean": 37.3,
             "latestYearAnomaly": -1.28,
-            "recent12MoAnomaly": -9.03,
-            "recent12MoPctAnomaly": -24.21
+            "recent12MoAnomaly": -5.54,
+            "recent12MoPctAnomaly": -14.85
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.14,
@@ -197,10 +197,10 @@
           "baseline2001_2010": {
             "mean": 60.57,
             "latestYearAnomaly": 11.6,
-            "recent12MoAnomaly": 10.01,
-            "recent12MoPctAnomaly": 16.53
+            "recent12MoAnomaly": 9.43,
+            "recent12MoPctAnomaly": 15.58
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 47.83,
           "historicalMax": 78.75,
           "historicalMean": 67.01
@@ -226,10 +226,10 @@
           "baseline2001_2010": {
             "mean": 1347.78,
             "latestYearAnomaly": 1244.92,
-            "recent12MoAnomaly": -803.08,
-            "recent12MoPctAnomaly": -59.59
+            "recent12MoAnomaly": 568.12,
+            "recent12MoPctAnomaly": 42.15
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 992.4,
           "historicalMax": 4417.4,
           "historicalMean": 2143.27
@@ -248,8 +248,8 @@
           "baseline2001_2010": {
             "mean": 1849.68,
             "latestYearAnomaly": 1837.72,
-            "recent12MoAnomaly": 1373.42,
-            "recent12MoPctAnomaly": 74.25
+            "recent12MoAnomaly": 1233.22,
+            "recent12MoPctAnomaly": 66.67
           },
           "recent12MoPercentile": 60,
           "historicalMin": 1459.1,
@@ -270,8 +270,8 @@
           "baseline2001_2010": {
             "mean": 36.11,
             "latestYearAnomaly": -0.27,
-            "recent12MoAnomaly": -7.97,
-            "recent12MoPctAnomaly": -22.08
+            "recent12MoAnomaly": -4.89,
+            "recent12MoPctAnomaly": -13.55
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.37,
@@ -292,10 +292,10 @@
           "baseline2001_2010": {
             "mean": 79.25,
             "latestYearAnomaly": 3.08,
-            "recent12MoAnomaly": 3.42,
-            "recent12MoPctAnomaly": 4.32
+            "recent12MoAnomaly": 2.92,
+            "recent12MoPctAnomaly": 3.69
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 76.83,
           "historicalMax": 88.33,
           "historicalMean": 81.34
@@ -321,10 +321,10 @@
           "baseline2001_2010": {
             "mean": 1352.61,
             "latestYearAnomaly": 729.59,
-            "recent12MoAnomaly": -689.01,
-            "recent12MoPctAnomaly": -50.94
+            "recent12MoAnomaly": 360.19,
+            "recent12MoPctAnomaly": 26.63
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1080.4,
           "historicalMax": 3900.2,
           "historicalMean": 1731.8
@@ -343,10 +343,10 @@
           "baseline2001_2010": {
             "mean": 1944.12,
             "latestYearAnomaly": 1174.88,
-            "recent12MoAnomaly": 924.18,
-            "recent12MoPctAnomaly": 47.54
+            "recent12MoAnomaly": 777.08,
+            "recent12MoPctAnomaly": 39.97
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 68,
           "historicalMin": 1622.5,
           "historicalMax": 5646.8,
           "historicalMean": 2542.93
@@ -365,8 +365,8 @@
           "baseline2001_2010": {
             "mean": 38.16,
             "latestYearAnomaly": -0.36,
-            "recent12MoAnomaly": -10.6,
-            "recent12MoPctAnomaly": -27.77
+            "recent12MoAnomaly": -7.05,
+            "recent12MoPctAnomaly": -18.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.35,
@@ -387,10 +387,10 @@
           "baseline2001_2010": {
             "mean": 69.35,
             "latestYearAnomaly": 5.48,
-            "recent12MoAnomaly": 5.9,
-            "recent12MoPctAnomaly": 8.51
+            "recent12MoAnomaly": 5.32,
+            "recent12MoPctAnomaly": 7.67
           },
-          "recent12MoPercentile": 70,
+          "recent12MoPercentile": 60,
           "historicalMin": 64.75,
           "historicalMax": 84.75,
           "historicalMean": 72.63
@@ -416,10 +416,10 @@
           "baseline2001_2010": {
             "mean": 1409.06,
             "latestYearAnomaly": 1188.34,
-            "recent12MoAnomaly": -767.16,
-            "recent12MoPctAnomaly": -54.44
+            "recent12MoAnomaly": 614.34,
+            "recent12MoPctAnomaly": 43.6
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 1068.4,
           "historicalMax": 4791.1,
           "historicalMean": 2123.75
@@ -438,10 +438,10 @@
           "baseline2001_2010": {
             "mean": 1954.41,
             "latestYearAnomaly": 1790.09,
-            "recent12MoAnomaly": 1405.09,
-            "recent12MoPctAnomaly": 71.89
+            "recent12MoAnomaly": 1257.79,
+            "recent12MoPctAnomaly": 64.36
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 1553.3,
           "historicalMax": 6629.5,
           "historicalMean": 2975.08
@@ -460,8 +460,8 @@
           "baseline2001_2010": {
             "mean": 37.07,
             "latestYearAnomaly": -0.5,
-            "recent12MoAnomaly": -9.76,
-            "recent12MoPctAnomaly": -26.32
+            "recent12MoAnomaly": -6.43,
+            "recent12MoPctAnomaly": -17.34
           },
           "recent12MoPercentile": 0,
           "historicalMin": 32.76,
@@ -482,10 +482,10 @@
           "baseline2001_2010": {
             "mean": 70.25,
             "latestYearAnomaly": 5.75,
-            "recent12MoAnomaly": 5.83,
-            "recent12MoPctAnomaly": 8.3
+            "recent12MoAnomaly": 5.17,
+            "recent12MoPctAnomaly": 7.36
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 66.92,
           "historicalMax": 85.33,
           "historicalMean": 73.85
@@ -511,10 +511,10 @@
           "baseline2001_2010": {
             "mean": 1113.61,
             "latestYearAnomaly": 327.89,
-            "recent12MoAnomaly": -277.11,
-            "recent12MoPctAnomaly": -24.88
+            "recent12MoAnomaly": 342.19,
+            "recent12MoPctAnomaly": 30.73
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 84,
           "historicalMin": 807.7,
           "historicalMax": 1940,
           "historicalMean": 1256.31
@@ -533,10 +533,10 @@
           "baseline2001_2010": {
             "mean": 1615.23,
             "latestYearAnomaly": 693.47,
-            "recent12MoAnomaly": 765.47,
-            "recent12MoPctAnomaly": 47.39
+            "recent12MoAnomaly": 574.17,
+            "recent12MoPctAnomaly": 35.55
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 1302.7,
           "historicalMax": 2891.5,
           "historicalMean": 1867.72
@@ -555,8 +555,8 @@
           "baseline2001_2010": {
             "mean": 39.84,
             "latestYearAnomaly": -0.06,
-            "recent12MoAnomaly": -13.44,
-            "recent12MoPctAnomaly": -33.75
+            "recent12MoAnomaly": -9.71,
+            "recent12MoPctAnomaly": -24.36
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.88,
@@ -577,10 +577,10 @@
           "baseline2001_2010": {
             "mean": 64.98,
             "latestYearAnomaly": 9.19,
-            "recent12MoAnomaly": 12.35,
-            "recent12MoPctAnomaly": 19
+            "recent12MoAnomaly": 10.69,
+            "recent12MoPctAnomaly": 16.44
           },
-          "recent12MoPercentile": 96,
+          "recent12MoPercentile": 92,
           "historicalMin": 59.67,
           "historicalMax": 80,
           "historicalMean": 67.97
@@ -606,10 +606,10 @@
           "baseline2001_2010": {
             "mean": 1289.04,
             "latestYearAnomaly": 350.76,
-            "recent12MoAnomaly": -279.84,
-            "recent12MoPctAnomaly": -21.71
+            "recent12MoAnomaly": 526.36,
+            "recent12MoPctAnomaly": 40.83
           },
-          "recent12MoPercentile": 8,
+          "recent12MoPercentile": 88,
           "historicalMin": 968.9,
           "historicalMax": 2880.5,
           "historicalMean": 1451.86
@@ -628,10 +628,10 @@
           "baseline2001_2010": {
             "mean": 2030.48,
             "latestYearAnomaly": 624.02,
-            "recent12MoAnomaly": 884.82,
-            "recent12MoPctAnomaly": 43.58
+            "recent12MoAnomaly": 680.42,
+            "recent12MoPctAnomaly": 33.51
           },
-          "recent12MoPercentile": 88,
+          "recent12MoPercentile": 72,
           "historicalMin": 1531.4,
           "historicalMax": 4812.9,
           "historicalMean": 2351.81
@@ -650,8 +650,8 @@
           "baseline2001_2010": {
             "mean": 38.19,
             "latestYearAnomaly": 0.44,
-            "recent12MoAnomaly": -9.78,
-            "recent12MoPctAnomaly": -25.61
+            "recent12MoAnomaly": -6.19,
+            "recent12MoPctAnomaly": -16.21
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.37,
@@ -672,10 +672,10 @@
           "baseline2001_2010": {
             "mean": 65.26,
             "latestYearAnomaly": 6.57,
-            "recent12MoAnomaly": 8.91,
-            "recent12MoPctAnomaly": 13.65
+            "recent12MoAnomaly": 7.41,
+            "recent12MoPctAnomaly": 11.36
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 60.92,
           "historicalMax": 83.25,
           "historicalMean": 68.28
@@ -701,10 +701,10 @@
           "baseline2001_2010": {
             "mean": 1352.61,
             "latestYearAnomaly": 729.59,
-            "recent12MoAnomaly": -689.01,
-            "recent12MoPctAnomaly": -50.94
+            "recent12MoAnomaly": 360.19,
+            "recent12MoPctAnomaly": 26.63
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1080.4,
           "historicalMax": 3900.2,
           "historicalMean": 1731.8
@@ -723,10 +723,10 @@
           "baseline2001_2010": {
             "mean": 1944.12,
             "latestYearAnomaly": 1174.88,
-            "recent12MoAnomaly": 924.18,
-            "recent12MoPctAnomaly": 47.54
+            "recent12MoAnomaly": 777.08,
+            "recent12MoPctAnomaly": 39.97
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 68,
           "historicalMin": 1622.5,
           "historicalMax": 5646.8,
           "historicalMean": 2542.93
@@ -745,8 +745,8 @@
           "baseline2001_2010": {
             "mean": 38.16,
             "latestYearAnomaly": -0.36,
-            "recent12MoAnomaly": -10.6,
-            "recent12MoPctAnomaly": -27.77
+            "recent12MoAnomaly": -7.05,
+            "recent12MoPctAnomaly": -18.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.35,
@@ -767,10 +767,10 @@
           "baseline2001_2010": {
             "mean": 69.35,
             "latestYearAnomaly": 5.48,
-            "recent12MoAnomaly": 5.9,
-            "recent12MoPctAnomaly": 8.51
+            "recent12MoAnomaly": 5.32,
+            "recent12MoPctAnomaly": 7.67
           },
-          "recent12MoPercentile": 70,
+          "recent12MoPercentile": 60,
           "historicalMin": 64.75,
           "historicalMax": 84.75,
           "historicalMean": 72.63
@@ -796,10 +796,10 @@
           "baseline2001_2010": {
             "mean": 882.52,
             "latestYearAnomaly": 149.28,
-            "recent12MoAnomaly": -568.62,
-            "recent12MoPctAnomaly": -64.43
+            "recent12MoAnomaly": -161.52,
+            "recent12MoPctAnomaly": -18.3
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 12,
           "historicalMin": 658.9,
           "historicalMax": 1224,
           "historicalMean": 905.14
@@ -818,10 +818,10 @@
           "baseline2001_2010": {
             "mean": 1242.73,
             "latestYearAnomaly": 224.07,
-            "recent12MoAnomaly": 106.67,
-            "recent12MoPctAnomaly": 8.58
+            "recent12MoAnomaly": 148.77,
+            "recent12MoPctAnomaly": 11.97
           },
-          "recent12MoPercentile": 64,
+          "recent12MoPercentile": 72,
           "historicalMin": 1014,
           "historicalMax": 1644.2,
           "historicalMean": 1286.28
@@ -840,8 +840,8 @@
           "baseline2001_2010": {
             "mean": 41.88,
             "latestYearAnomaly": 0.34,
-            "recent12MoAnomaly": -15.07,
-            "recent12MoPctAnomaly": -35.98
+            "recent12MoAnomaly": -9.8,
+            "recent12MoPctAnomaly": -23.41
           },
           "recent12MoPercentile": 0,
           "historicalMin": 39.33,
@@ -862,10 +862,10 @@
           "baseline2001_2010": {
             "mean": 55.1,
             "latestYearAnomaly": 5.82,
-            "recent12MoAnomaly": 4.73,
-            "recent12MoPctAnomaly": 8.59
+            "recent12MoAnomaly": 3.23,
+            "recent12MoPctAnomaly": 5.86
           },
-          "recent12MoPercentile": 76,
+          "recent12MoPercentile": 72,
           "historicalMin": 48.5,
           "historicalMax": 65.67,
           "historicalMean": 55.94
@@ -891,10 +891,10 @@
           "baseline2001_2010": {
             "mean": 1462.94,
             "latestYearAnomaly": 1396.46,
-            "recent12MoAnomaly": -820.94,
-            "recent12MoPctAnomaly": -56.12
+            "recent12MoAnomaly": 797.26,
+            "recent12MoPctAnomaly": 54.5
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 48,
           "historicalMin": 882.1,
           "historicalMax": 5604.9,
           "historicalMean": 2329.5
@@ -913,8 +913,8 @@
           "baseline2001_2010": {
             "mean": 2028.55,
             "latestYearAnomaly": 2034.25,
-            "recent12MoAnomaly": 1678.35,
-            "recent12MoPctAnomaly": 82.74
+            "recent12MoAnomaly": 1535.85,
+            "recent12MoPctAnomaly": 75.71
           },
           "recent12MoPercentile": 72,
           "historicalMin": 1228.4,
@@ -935,8 +935,8 @@
           "baseline2001_2010": {
             "mean": 36.07,
             "latestYearAnomaly": -1.39,
-            "recent12MoAnomaly": -7.76,
-            "recent12MoPctAnomaly": -21.52
+            "recent12MoAnomaly": -5.99,
+            "recent12MoPctAnomaly": -16.61
           },
           "recent12MoPercentile": 0,
           "historicalMin": 32.33,
@@ -957,10 +957,10 @@
           "baseline2001_2010": {
             "mean": 65.59,
             "latestYearAnomaly": 9.58,
-            "recent12MoAnomaly": 8.91,
-            "recent12MoPctAnomaly": 13.58
+            "recent12MoAnomaly": 8.33,
+            "recent12MoPctAnomaly": 12.7
           },
-          "recent12MoPercentile": 64,
+          "recent12MoPercentile": 58,
           "historicalMin": 55.92,
           "historicalMax": 84.83,
           "historicalMean": 71.36
@@ -986,10 +986,10 @@
           "baseline2001_2010": {
             "mean": 916.28,
             "latestYearAnomaly": 299.22,
-            "recent12MoAnomaly": -526.68,
-            "recent12MoPctAnomaly": -57.48
+            "recent12MoAnomaly": 210.82,
+            "recent12MoPctAnomaly": 23.01
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 620.8,
           "historicalMax": 1511,
           "historicalMean": 1036.78
@@ -1008,10 +1008,10 @@
           "baseline2001_2010": {
             "mean": 1297.48,
             "latestYearAnomaly": 501.82,
-            "recent12MoAnomaly": 493.02,
-            "recent12MoPctAnomaly": 38
+            "recent12MoAnomaly": 560.32,
+            "recent12MoPctAnomaly": 43.19
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 76,
           "historicalMin": 1095.1,
           "historicalMax": 2307.8,
           "historicalMean": 1508.28
@@ -1030,8 +1030,8 @@
           "baseline2001_2010": {
             "mean": 42.41,
             "latestYearAnomaly": -0.08,
-            "recent12MoAnomaly": -14.59,
-            "recent12MoPctAnomaly": -34.4
+            "recent12MoAnomaly": -9.62,
+            "recent12MoPctAnomaly": -22.68
           },
           "recent12MoPercentile": 0,
           "historicalMin": 38.71,
@@ -1052,8 +1052,8 @@
           "baseline2001_2010": {
             "mean": 63.87,
             "latestYearAnomaly": 7.8,
-            "recent12MoAnomaly": 7.38,
-            "recent12MoPctAnomaly": 11.56
+            "recent12MoAnomaly": 7.05,
+            "recent12MoPctAnomaly": 11.04
           },
           "recent12MoPercentile": 84,
           "historicalMin": 58.92,
@@ -1081,10 +1081,10 @@
           "baseline2001_2010": {
             "mean": 1358.02,
             "latestYearAnomaly": 549.08,
-            "recent12MoAnomaly": -538.32,
-            "recent12MoPctAnomaly": -39.64
+            "recent12MoAnomaly": 397.38,
+            "recent12MoPctAnomaly": 29.26
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 76,
           "historicalMin": 1110.1,
           "historicalMax": 3467.5,
           "historicalMean": 1606.42
@@ -1103,8 +1103,8 @@
           "baseline2001_2010": {
             "mean": 2047.99,
             "latestYearAnomaly": 841.91,
-            "recent12MoAnomaly": 784.61,
-            "recent12MoPctAnomaly": 38.31
+            "recent12MoAnomaly": 645.01,
+            "recent12MoPctAnomaly": 31.49
           },
           "recent12MoPercentile": 68,
           "historicalMin": 1660.1,
@@ -1125,8 +1125,8 @@
           "baseline2001_2010": {
             "mean": 38.17,
             "latestYearAnomaly": -0.17,
-            "recent12MoAnomaly": -10.48,
-            "recent12MoPctAnomaly": -27.45
+            "recent12MoAnomaly": -6.96,
+            "recent12MoPctAnomaly": -18.23
           },
           "recent12MoPercentile": 0,
           "historicalMin": 32.79,
@@ -1147,10 +1147,10 @@
           "baseline2001_2010": {
             "mean": 67.03,
             "latestYearAnomaly": 6.22,
-            "recent12MoAnomaly": 6.39,
-            "recent12MoPctAnomaly": 9.54
+            "recent12MoAnomaly": 5.47,
+            "recent12MoPctAnomaly": 8.17
           },
-          "recent12MoPercentile": 78,
+          "recent12MoPercentile": 68,
           "historicalMin": 63.42,
           "historicalMax": 84.08,
           "historicalMean": 70.05
@@ -1176,10 +1176,10 @@
           "baseline2001_2010": {
             "mean": 2620.75,
             "latestYearAnomaly": 1901.95,
-            "recent12MoAnomaly": -1872.85,
-            "recent12MoPctAnomaly": -71.46
+            "recent12MoAnomaly": 795.55,
+            "recent12MoPctAnomaly": 30.36
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 40,
           "historicalMin": 1613.8,
           "historicalMax": 7215.2,
           "historicalMean": 3972.57
@@ -1198,10 +1198,10 @@
           "baseline2001_2010": {
             "mean": 3668.67,
             "latestYearAnomaly": 2674.63,
-            "recent12MoAnomaly": 2114.43,
-            "recent12MoPctAnomaly": 57.63
+            "recent12MoAnomaly": 1758.43,
+            "recent12MoPctAnomaly": 47.93
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 56,
           "historicalMin": 2212.6,
           "historicalMax": 9818.4,
           "historicalMean": 5414.82
@@ -1220,8 +1220,8 @@
           "baseline2001_2010": {
             "mean": 31.67,
             "latestYearAnomaly": -0.21,
-            "recent12MoAnomaly": -4.67,
-            "recent12MoPctAnomaly": -14.75
+            "recent12MoAnomaly": -4,
+            "recent12MoPctAnomaly": -12.63
           },
           "recent12MoPercentile": 0,
           "historicalMin": 29.8,
@@ -1242,10 +1242,10 @@
           "baseline2001_2010": {
             "mean": 71.75,
             "latestYearAnomaly": 3.92,
-            "recent12MoAnomaly": 3.17,
-            "recent12MoPctAnomaly": 4.42
+            "recent12MoAnomaly": 2.5,
+            "recent12MoPctAnomaly": 3.48
           },
-          "recent12MoPercentile": 56,
+          "recent12MoPercentile": 48,
           "historicalMin": 66.58,
           "historicalMax": 83.58,
           "historicalMean": 74.73
@@ -1271,10 +1271,10 @@
           "baseline2001_2010": {
             "mean": 1135.16,
             "latestYearAnomaly": 447.04,
-            "recent12MoAnomaly": -297.06,
-            "recent12MoPctAnomaly": -26.17
+            "recent12MoAnomaly": 479.74,
+            "recent12MoPctAnomaly": 42.26
           },
-          "recent12MoPercentile": 8,
+          "recent12MoPercentile": 84,
           "historicalMin": 812,
           "historicalMax": 2530.9,
           "historicalMean": 1308.24
@@ -1293,10 +1293,10 @@
           "baseline2001_2010": {
             "mean": 1680.87,
             "latestYearAnomaly": 781.13,
-            "recent12MoAnomaly": 957.43,
-            "recent12MoPctAnomaly": 56.96
+            "recent12MoAnomaly": 773.93,
+            "recent12MoPctAnomaly": 46.04
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1253.7,
           "historicalMax": 4046.6,
           "historicalMean": 2029.46
@@ -1315,8 +1315,8 @@
           "baseline2001_2010": {
             "mean": 39.94,
             "latestYearAnomaly": 0.34,
-            "recent12MoAnomaly": -12.5,
-            "recent12MoPctAnomaly": -31.3
+            "recent12MoAnomaly": -8.82,
+            "recent12MoPctAnomaly": -22.09
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.95,
@@ -1337,10 +1337,10 @@
           "baseline2001_2010": {
             "mean": 65.63,
             "latestYearAnomaly": 8.29,
-            "recent12MoAnomaly": 11.2,
-            "recent12MoPctAnomaly": 17.06
+            "recent12MoAnomaly": 9.7,
+            "recent12MoPctAnomaly": 14.78
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 84,
           "historicalMin": 57.58,
           "historicalMax": 81,
           "historicalMean": 68.86
@@ -1366,10 +1366,10 @@
           "baseline2001_2010": {
             "mean": 1065.73,
             "latestYearAnomaly": 310.27,
-            "recent12MoAnomaly": -281.93,
-            "recent12MoPctAnomaly": -26.45
+            "recent12MoAnomaly": 318.17,
+            "recent12MoPctAnomaly": 29.85
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 76,
           "historicalMin": 863.1,
           "historicalMax": 2020,
           "historicalMean": 1250.95
@@ -1388,10 +1388,10 @@
           "baseline2001_2010": {
             "mean": 1474.97,
             "latestYearAnomaly": 676.53,
-            "recent12MoAnomaly": 784.73,
-            "recent12MoPctAnomaly": 53.2
+            "recent12MoAnomaly": 608.03,
+            "recent12MoPctAnomaly": 41.22
           },
-          "recent12MoPercentile": 88,
+          "recent12MoPercentile": 76,
           "historicalMin": 1227.2,
           "historicalMax": 2836.8,
           "historicalMean": 1741.1
@@ -1410,8 +1410,8 @@
           "baseline2001_2010": {
             "mean": 40.8,
             "latestYearAnomaly": -0.59,
-            "recent12MoAnomaly": -14.37,
-            "recent12MoPctAnomaly": -35.22
+            "recent12MoAnomaly": -10.1,
+            "recent12MoPctAnomaly": -24.75
           },
           "recent12MoPercentile": 0,
           "historicalMin": 36.66,
@@ -1432,8 +1432,8 @@
           "baseline2001_2010": {
             "mean": 61.37,
             "latestYearAnomaly": 9.88,
-            "recent12MoAnomaly": 14.05,
-            "recent12MoPctAnomaly": 22.9
+            "recent12MoAnomaly": 12.21,
+            "recent12MoPctAnomaly": 19.9
           },
           "recent12MoPercentile": 96,
           "historicalMin": 57.75,
@@ -1461,10 +1461,10 @@
           "baseline2001_2010": {
             "mean": 1114.29,
             "latestYearAnomaly": 488.61,
-            "recent12MoAnomaly": -437.69,
-            "recent12MoPctAnomaly": -39.28
+            "recent12MoAnomaly": 420.61,
+            "recent12MoPctAnomaly": 37.75
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 76,
           "historicalMin": 845.2,
           "historicalMax": 2620,
           "historicalMean": 1317.95
@@ -1483,10 +1483,10 @@
           "baseline2001_2010": {
             "mean": 1633.83,
             "latestYearAnomaly": 859.77,
-            "recent12MoAnomaly": 891.17,
-            "recent12MoPctAnomaly": 54.54
+            "recent12MoAnomaly": 760.47,
+            "recent12MoPctAnomaly": 46.55
           },
-          "recent12MoPercentile": 80,
+          "recent12MoPercentile": 72,
           "historicalMin": 1268.7,
           "historicalMax": 4106.9,
           "historicalMean": 2021.11
@@ -1505,8 +1505,8 @@
           "baseline2001_2010": {
             "mean": 40.3,
             "latestYearAnomaly": 0.08,
-            "recent12MoAnomaly": -12.53,
-            "recent12MoPctAnomaly": -31.09
+            "recent12MoAnomaly": -8.61,
+            "recent12MoPctAnomaly": -21.37
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.79,
@@ -1527,10 +1527,10 @@
           "baseline2001_2010": {
             "mean": 64.6,
             "latestYearAnomaly": 8.23,
-            "recent12MoAnomaly": 9.98,
-            "recent12MoPctAnomaly": 15.45
+            "recent12MoAnomaly": 8.9,
+            "recent12MoPctAnomaly": 13.78
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 82,
           "historicalMin": 57.5,
           "historicalMax": 80.83,
           "historicalMean": 68.26
@@ -1556,10 +1556,10 @@
           "baseline2001_2010": {
             "mean": 1485.89,
             "latestYearAnomaly": 1014.11,
-            "recent12MoAnomaly": -752.29,
-            "recent12MoPctAnomaly": -50.63
+            "recent12MoAnomaly": 503.61,
+            "recent12MoPctAnomaly": 33.89
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1136.2,
           "historicalMax": 4785.9,
           "historicalMean": 2029.2
@@ -1578,8 +1578,8 @@
           "baseline2001_2010": {
             "mean": 2125.91,
             "latestYearAnomaly": 1515.29,
-            "recent12MoAnomaly": 1142.29,
-            "recent12MoPctAnomaly": 53.73
+            "recent12MoAnomaly": 1008.79,
+            "recent12MoPctAnomaly": 47.45
           },
           "recent12MoPercentile": 72,
           "historicalMin": 1645.4,
@@ -1600,8 +1600,8 @@
           "baseline2001_2010": {
             "mean": 37.24,
             "latestYearAnomaly": -0.91,
-            "recent12MoAnomaly": -9.86,
-            "recent12MoPctAnomaly": -26.49
+            "recent12MoAnomaly": -6.95,
+            "recent12MoPctAnomaly": -18.68
           },
           "recent12MoPercentile": 0,
           "historicalMin": 32.31,
@@ -1622,10 +1622,10 @@
           "baseline2001_2010": {
             "mean": 69.36,
             "latestYearAnomaly": 6.89,
-            "recent12MoAnomaly": 6.47,
-            "recent12MoPctAnomaly": 9.33
+            "recent12MoAnomaly": 5.97,
+            "recent12MoPctAnomaly": 8.61
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 64,
           "historicalMin": 64.58,
           "historicalMax": 86.83,
           "historicalMean": 73.37
@@ -1651,10 +1651,10 @@
           "baseline2001_2010": {
             "mean": 1236.21,
             "latestYearAnomaly": 189.69,
-            "recent12MoAnomaly": -287.11,
-            "recent12MoPctAnomaly": -23.23
+            "recent12MoAnomaly": 352.89,
+            "recent12MoPctAnomaly": 28.55
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 80,
           "historicalMin": 925.7,
           "historicalMax": 2222.5,
           "historicalMean": 1402.69
@@ -1673,10 +1673,10 @@
           "baseline2001_2010": {
             "mean": 1779.24,
             "latestYearAnomaly": 609.36,
-            "recent12MoAnomaly": 786.76,
-            "recent12MoPctAnomaly": 44.22
+            "recent12MoAnomaly": 581.36,
+            "recent12MoPctAnomaly": 32.67
           },
-          "recent12MoPercentile": 88,
+          "recent12MoPercentile": 76,
           "historicalMin": 1402.9,
           "historicalMax": 3230.6,
           "historicalMean": 2039.92
@@ -1695,8 +1695,8 @@
           "baseline2001_2010": {
             "mean": 39.54,
             "latestYearAnomaly": -0.63,
-            "recent12MoAnomaly": -12.56,
-            "recent12MoPctAnomaly": -31.77
+            "recent12MoAnomaly": -8.96,
+            "recent12MoPctAnomaly": -22.66
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.01,
@@ -1717,10 +1717,10 @@
           "baseline2001_2010": {
             "mean": 63.33,
             "latestYearAnomaly": 7.75,
-            "recent12MoAnomaly": 11.67,
-            "recent12MoPctAnomaly": 18.43
+            "recent12MoAnomaly": 9.75,
+            "recent12MoPctAnomaly": 15.4
           },
-          "recent12MoPercentile": 96,
+          "recent12MoPercentile": 92,
           "historicalMin": 59.67,
           "historicalMax": 76.92,
           "historicalMean": 66.09
@@ -1746,10 +1746,10 @@
           "baseline2001_2010": {
             "mean": 1261.67,
             "latestYearAnomaly": 408.43,
-            "recent12MoAnomaly": -308.57,
-            "recent12MoPctAnomaly": -24.46
+            "recent12MoAnomaly": 503.03,
+            "recent12MoPctAnomaly": 39.87
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 88,
           "historicalMin": 933.9,
           "historicalMax": 2881,
           "historicalMean": 1426.5
@@ -1768,10 +1768,10 @@
           "baseline2001_2010": {
             "mean": 1923.3,
             "latestYearAnomaly": 715.8,
-            "recent12MoAnomaly": 938.2,
-            "recent12MoPctAnomaly": 48.78
+            "recent12MoAnomaly": 702,
+            "recent12MoPctAnomaly": 36.5
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 1506,
           "historicalMax": 4630.6,
           "historicalMean": 2258.37
@@ -1790,8 +1790,8 @@
           "baseline2001_2010": {
             "mean": 39.13,
             "latestYearAnomaly": 0.47,
-            "recent12MoAnomaly": -11.03,
-            "recent12MoPctAnomaly": -28.19
+            "recent12MoAnomaly": -7.56,
+            "recent12MoPctAnomaly": -19.33
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.21,
@@ -1812,10 +1812,10 @@
           "baseline2001_2010": {
             "mean": 65.02,
             "latestYearAnomaly": 6.9,
-            "recent12MoAnomaly": 9.73,
-            "recent12MoPctAnomaly": 14.97
+            "recent12MoAnomaly": 7.9,
+            "recent12MoPctAnomaly": 12.16
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 58.25,
           "historicalMax": 81.67,
           "historicalMean": 67.93
@@ -1841,10 +1841,10 @@
           "baseline2001_2010": {
             "mean": 1148.02,
             "latestYearAnomaly": 599.78,
-            "recent12MoAnomaly": -577.92,
-            "recent12MoPctAnomaly": -50.34
+            "recent12MoAnomaly": 368.68,
+            "recent12MoPctAnomaly": 32.11
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 875.9,
           "historicalMax": 2920.5,
           "historicalMean": 1443.82
@@ -1863,10 +1863,10 @@
           "baseline2001_2010": {
             "mean": 1648.67,
             "latestYearAnomaly": 1005.43,
-            "recent12MoAnomaly": 848.83,
-            "recent12MoPctAnomaly": 51.49
+            "recent12MoAnomaly": 760.93,
+            "recent12MoPctAnomaly": 46.15
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 68,
           "historicalMin": 1368.9,
           "historicalMax": 4441.1,
           "historicalMean": 2148.64
@@ -1885,8 +1885,8 @@
           "baseline2001_2010": {
             "mean": 40.66,
             "latestYearAnomaly": -0.71,
-            "recent12MoAnomaly": -12.61,
-            "recent12MoPctAnomaly": -31.01
+            "recent12MoAnomaly": -8.25,
+            "recent12MoPctAnomaly": -20.29
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.87,
@@ -1907,10 +1907,10 @@
           "baseline2001_2010": {
             "mean": 67.58,
             "latestYearAnomaly": 7,
-            "recent12MoAnomaly": 7.75,
-            "recent12MoPctAnomaly": 11.46
+            "recent12MoAnomaly": 7,
+            "recent12MoPctAnomaly": 10.35
           },
-          "recent12MoPercentile": 80,
+          "recent12MoPercentile": 66,
           "historicalMin": 62.33,
           "historicalMax": 84.08,
           "historicalMean": 71.16
@@ -1936,10 +1936,10 @@
           "baseline2001_2010": {
             "mean": 1565.44,
             "latestYearAnomaly": 563.46,
-            "recent12MoAnomaly": -182.64,
-            "recent12MoPctAnomaly": -11.67
+            "recent12MoAnomaly": 961.46,
+            "recent12MoPctAnomaly": 61.42
           },
-          "recent12MoPercentile": 8,
+          "recent12MoPercentile": 84,
           "historicalMin": 1219.7,
           "historicalMax": 3625.1,
           "historicalMean": 1932.27
@@ -1958,10 +1958,10 @@
           "baseline2001_2010": {
             "mean": 2472.34,
             "latestYearAnomaly": 1189.76,
-            "recent12MoAnomaly": 1543.76,
-            "recent12MoPctAnomaly": 62.44
+            "recent12MoAnomaly": 1222.46,
+            "recent12MoPctAnomaly": 49.45
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 72,
           "historicalMin": 1875.7,
           "historicalMax": 6144.9,
           "historicalMean": 3090.62
@@ -1980,8 +1980,8 @@
           "baseline2001_2010": {
             "mean": 37.85,
             "latestYearAnomaly": 0.17,
-            "recent12MoAnomaly": -9.1,
-            "recent12MoPctAnomaly": -24.04
+            "recent12MoAnomaly": -5.9,
+            "recent12MoPctAnomaly": -15.58
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.26,
@@ -2002,10 +2002,10 @@
           "baseline2001_2010": {
             "mean": 68.78,
             "latestYearAnomaly": 5.64,
-            "recent12MoAnomaly": 8.97,
-            "recent12MoPctAnomaly": 13.05
+            "recent12MoAnomaly": 7.3,
+            "recent12MoPctAnomaly": 10.62
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 72,
           "historicalMin": 64,
           "historicalMax": 84.42,
           "historicalMean": 71.92
@@ -2031,10 +2031,10 @@
           "baseline2001_2010": {
             "mean": 1293.98,
             "latestYearAnomaly": 300.02,
-            "recent12MoAnomaly": -255.78,
-            "recent12MoPctAnomaly": -19.77
+            "recent12MoAnomaly": 469.22,
+            "recent12MoPctAnomaly": 36.26
           },
-          "recent12MoPercentile": 8,
+          "recent12MoPercentile": 84,
           "historicalMin": 899.9,
           "historicalMax": 2435.8,
           "historicalMean": 1490.5
@@ -2053,10 +2053,10 @@
           "baseline2001_2010": {
             "mean": 1926.66,
             "latestYearAnomaly": 719.84,
-            "recent12MoAnomaly": 884.54,
-            "recent12MoPctAnomaly": 45.91
+            "recent12MoAnomaly": 659.84,
+            "recent12MoPctAnomaly": 34.25
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1530.8,
           "historicalMax": 3899.1,
           "historicalMean": 2275.24
@@ -2075,8 +2075,8 @@
           "baseline2001_2010": {
             "mean": 38.86,
             "latestYearAnomaly": -0.18,
-            "recent12MoAnomaly": -11.56,
-            "recent12MoPctAnomaly": -29.76
+            "recent12MoAnomaly": -8.03,
+            "recent12MoPctAnomaly": -20.67
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.41,
@@ -2097,10 +2097,10 @@
           "baseline2001_2010": {
             "mean": 64.72,
             "latestYearAnomaly": 7.45,
-            "recent12MoAnomaly": 11.11,
-            "recent12MoPctAnomaly": 17.16
+            "recent12MoAnomaly": 9.11,
+            "recent12MoPctAnomaly": 14.07
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 88,
           "historicalMin": 59.75,
           "historicalMax": 78.92,
           "historicalMean": 67.62
@@ -2126,10 +2126,10 @@
           "baseline2001_2010": {
             "mean": 1003.88,
             "latestYearAnomaly": 562.42,
-            "recent12MoAnomaly": -529.78,
-            "recent12MoPctAnomaly": -52.77
+            "recent12MoAnomaly": 394.22,
+            "recent12MoPctAnomaly": 39.27
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 64,
           "historicalMin": 650.5,
           "historicalMax": 2231.2,
           "historicalMean": 1256.13
@@ -2148,10 +2148,10 @@
           "baseline2001_2010": {
             "mean": 1433.24,
             "latestYearAnomaly": 909.56,
-            "recent12MoAnomaly": 805.36,
-            "recent12MoPctAnomaly": 56.19
+            "recent12MoAnomaly": 812.36,
+            "recent12MoPctAnomaly": 56.68
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 76,
           "historicalMin": 1103.5,
           "historicalMax": 3482.9,
           "historicalMean": 1849.42
@@ -2170,8 +2170,8 @@
           "baseline2001_2010": {
             "mean": 41.76,
             "latestYearAnomaly": -0.29,
-            "recent12MoAnomaly": -13.51,
-            "recent12MoPctAnomaly": -32.35
+            "recent12MoAnomaly": -8.68,
+            "recent12MoPctAnomaly": -20.79
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.87,
@@ -2192,10 +2192,10 @@
           "baseline2001_2010": {
             "mean": 67.71,
             "latestYearAnomaly": 8.29,
-            "recent12MoAnomaly": 8.12,
-            "recent12MoPctAnomaly": 11.99
+            "recent12MoAnomaly": 7.62,
+            "recent12MoPctAnomaly": 11.26
           },
-          "recent12MoPercentile": 80,
+          "recent12MoPercentile": 72,
           "historicalMin": 62.42,
           "historicalMax": 83.25,
           "historicalMean": 71.35
@@ -2221,10 +2221,10 @@
           "baseline2001_2010": {
             "mean": 1222.46,
             "latestYearAnomaly": 851.14,
-            "recent12MoAnomaly": -698.46,
-            "recent12MoPctAnomaly": -57.14
+            "recent12MoAnomaly": 398.04,
+            "recent12MoPctAnomaly": 32.56
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 892.6,
           "historicalMax": 3515.8,
           "historicalMean": 1705.06
@@ -2243,10 +2243,10 @@
           "baseline2001_2010": {
             "mean": 1709.26,
             "latestYearAnomaly": 1303.54,
-            "recent12MoAnomaly": 966.44,
-            "recent12MoPctAnomaly": 56.54
+            "recent12MoAnomaly": 873.34,
+            "recent12MoPctAnomaly": 51.09
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 1374.4,
           "historicalMax": 5083.7,
           "historicalMean": 2432.21
@@ -2265,8 +2265,8 @@
           "baseline2001_2010": {
             "mean": 39.75,
             "latestYearAnomaly": -0.75,
-            "recent12MoAnomaly": -11.21,
-            "recent12MoPctAnomaly": -28.2
+            "recent12MoAnomaly": -6.99,
+            "recent12MoPctAnomaly": -17.59
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.47,
@@ -2287,10 +2287,10 @@
           "baseline2001_2010": {
             "mean": 72.29,
             "latestYearAnomaly": 4.79,
-            "recent12MoAnomaly": 5.04,
-            "recent12MoPctAnomaly": 6.97
+            "recent12MoAnomaly": 4.46,
+            "recent12MoPctAnomaly": 6.17
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 68.08,
           "historicalMax": 85.5,
           "historicalMean": 75.16
@@ -2316,10 +2316,10 @@
           "baseline2001_2010": {
             "mean": 916.28,
             "latestYearAnomaly": 299.22,
-            "recent12MoAnomaly": -526.68,
-            "recent12MoPctAnomaly": -57.48
+            "recent12MoAnomaly": 210.82,
+            "recent12MoPctAnomaly": 23.01
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 620.8,
           "historicalMax": 1511,
           "historicalMean": 1036.78
@@ -2338,10 +2338,10 @@
           "baseline2001_2010": {
             "mean": 1297.48,
             "latestYearAnomaly": 501.82,
-            "recent12MoAnomaly": 493.02,
-            "recent12MoPctAnomaly": 38
+            "recent12MoAnomaly": 560.32,
+            "recent12MoPctAnomaly": 43.19
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 76,
           "historicalMin": 1095.1,
           "historicalMax": 2307.8,
           "historicalMean": 1508.28
@@ -2360,8 +2360,8 @@
           "baseline2001_2010": {
             "mean": 42.41,
             "latestYearAnomaly": -0.08,
-            "recent12MoAnomaly": -14.59,
-            "recent12MoPctAnomaly": -34.4
+            "recent12MoAnomaly": -9.62,
+            "recent12MoPctAnomaly": -22.68
           },
           "recent12MoPercentile": 0,
           "historicalMin": 38.71,
@@ -2382,8 +2382,8 @@
           "baseline2001_2010": {
             "mean": 63.87,
             "latestYearAnomaly": 7.8,
-            "recent12MoAnomaly": 7.38,
-            "recent12MoPctAnomaly": 11.56
+            "recent12MoAnomaly": 7.05,
+            "recent12MoPctAnomaly": 11.04
           },
           "recent12MoPercentile": 84,
           "historicalMin": 58.92,
@@ -2411,10 +2411,10 @@
           "baseline2001_2010": {
             "mean": 1113.61,
             "latestYearAnomaly": 327.89,
-            "recent12MoAnomaly": -277.11,
-            "recent12MoPctAnomaly": -24.88
+            "recent12MoAnomaly": 342.19,
+            "recent12MoPctAnomaly": 30.73
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 84,
           "historicalMin": 807.7,
           "historicalMax": 1940,
           "historicalMean": 1256.31
@@ -2433,10 +2433,10 @@
           "baseline2001_2010": {
             "mean": 1615.23,
             "latestYearAnomaly": 693.47,
-            "recent12MoAnomaly": 765.47,
-            "recent12MoPctAnomaly": 47.39
+            "recent12MoAnomaly": 574.17,
+            "recent12MoPctAnomaly": 35.55
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 1302.7,
           "historicalMax": 2891.5,
           "historicalMean": 1867.72
@@ -2455,8 +2455,8 @@
           "baseline2001_2010": {
             "mean": 39.84,
             "latestYearAnomaly": -0.06,
-            "recent12MoAnomaly": -13.44,
-            "recent12MoPctAnomaly": -33.75
+            "recent12MoAnomaly": -9.71,
+            "recent12MoPctAnomaly": -24.36
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.88,
@@ -2477,10 +2477,10 @@
           "baseline2001_2010": {
             "mean": 64.98,
             "latestYearAnomaly": 9.19,
-            "recent12MoAnomaly": 12.35,
-            "recent12MoPctAnomaly": 19
+            "recent12MoAnomaly": 10.69,
+            "recent12MoPctAnomaly": 16.44
           },
-          "recent12MoPercentile": 96,
+          "recent12MoPercentile": 92,
           "historicalMin": 59.67,
           "historicalMax": 80,
           "historicalMean": 67.97
@@ -2506,10 +2506,10 @@
           "baseline2001_2010": {
             "mean": 1479.96,
             "latestYearAnomaly": 1035.44,
-            "recent12MoAnomaly": -746.86,
-            "recent12MoPctAnomaly": -50.46
+            "recent12MoAnomaly": 518.94,
+            "recent12MoPctAnomaly": 35.06
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1067.4,
           "historicalMax": 4817.6,
           "historicalMean": 2033.93
@@ -2528,10 +2528,10 @@
           "baseline2001_2010": {
             "mean": 2116.45,
             "latestYearAnomaly": 1539.55,
-            "recent12MoAnomaly": 1156.45,
-            "recent12MoPctAnomaly": 54.64
+            "recent12MoAnomaly": 1032.05,
+            "recent12MoPctAnomaly": 48.76
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 68,
           "historicalMin": 1533.8,
           "historicalMax": 6692.8,
           "historicalMean": 2888.31
@@ -2550,8 +2550,8 @@
           "baseline2001_2010": {
             "mean": 38.5,
             "latestYearAnomaly": -0.88,
-            "recent12MoAnomaly": -9.68,
-            "recent12MoPctAnomaly": -25.14
+            "recent12MoAnomaly": -7.08,
+            "recent12MoPctAnomaly": -18.38
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.15,
@@ -2572,8 +2572,8 @@
           "baseline2001_2010": {
             "mean": 67.87,
             "latestYearAnomaly": 7.63,
-            "recent12MoAnomaly": 7.3,
-            "recent12MoPctAnomaly": 10.76
+            "recent12MoAnomaly": 6.71,
+            "recent12MoPctAnomaly": 9.89
           },
           "recent12MoPercentile": 68,
           "historicalMin": 61.67,
@@ -2601,10 +2601,10 @@
           "baseline2001_2010": {
             "mean": 1107.28,
             "latestYearAnomaly": 650.02,
-            "recent12MoAnomaly": -681.38,
-            "recent12MoPctAnomaly": -61.54
+            "recent12MoAnomaly": 291.52,
+            "recent12MoPctAnomaly": 26.33
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 52,
           "historicalMin": 751,
           "historicalMax": 2586.2,
           "historicalMean": 1425.32
@@ -2623,8 +2623,8 @@
           "baseline2001_2010": {
             "mean": 1553.19,
             "latestYearAnomaly": 960.91,
-            "recent12MoAnomaly": 743.81,
-            "recent12MoPctAnomaly": 47.89
+            "recent12MoAnomaly": 723.81,
+            "recent12MoPctAnomaly": 46.6
           },
           "recent12MoPercentile": 68,
           "historicalMin": 1231.4,
@@ -2645,8 +2645,8 @@
           "baseline2001_2010": {
             "mean": 40.71,
             "latestYearAnomaly": -0.43,
-            "recent12MoAnomaly": -11.55,
-            "recent12MoPctAnomaly": -28.37
+            "recent12MoAnomaly": -7.15,
+            "recent12MoPctAnomaly": -17.56
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.68,
@@ -2667,10 +2667,10 @@
           "baseline2001_2010": {
             "mean": 76.47,
             "latestYearAnomaly": 3.61,
-            "recent12MoAnomaly": 3.53,
-            "recent12MoPctAnomaly": 4.62
+            "recent12MoAnomaly": 3.03,
+            "recent12MoPctAnomaly": 3.97
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 60,
           "historicalMin": 73,
           "historicalMax": 85.42,
           "historicalMean": 78.15
@@ -2696,10 +2696,10 @@
           "baseline2001_2010": {
             "mean": 1399.09,
             "latestYearAnomaly": 448.91,
-            "recent12MoAnomaly": -203.99,
-            "recent12MoPctAnomaly": -14.58
+            "recent12MoAnomaly": 713.31,
+            "recent12MoPctAnomaly": 50.98
           },
-          "recent12MoPercentile": 12,
+          "recent12MoPercentile": 88,
           "historicalMin": 994.1,
           "historicalMax": 3214.4,
           "historicalMean": 1659.34
@@ -2718,10 +2718,10 @@
           "baseline2001_2010": {
             "mean": 2144.2,
             "latestYearAnomaly": 913.8,
-            "recent12MoAnomaly": 1193.6,
-            "recent12MoPctAnomaly": 55.67
+            "recent12MoAnomaly": 927.6,
+            "recent12MoPctAnomaly": 43.26
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1734.7,
           "historicalMax": 5259.9,
           "historicalMean": 2611.21
@@ -2740,8 +2740,8 @@
           "baseline2001_2010": {
             "mean": 38.95,
             "latestYearAnomaly": 0.3,
-            "recent12MoAnomaly": -10.82,
-            "recent12MoPctAnomaly": -27.77
+            "recent12MoAnomaly": -7.35,
+            "recent12MoPctAnomaly": -18.86
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.11,
@@ -2762,10 +2762,10 @@
           "baseline2001_2010": {
             "mean": 66.78,
             "latestYearAnomaly": 6.47,
-            "recent12MoAnomaly": 10.05,
-            "recent12MoPctAnomaly": 15.05
+            "recent12MoAnomaly": 8.14,
+            "recent12MoPctAnomaly": 12.19
           },
-          "recent12MoPercentile": 88,
+          "recent12MoPercentile": 80,
           "historicalMin": 61.67,
           "historicalMax": 82.58,
           "historicalMean": 69.71
@@ -2791,10 +2791,10 @@
           "baseline2001_2010": {
             "mean": 1350.6,
             "latestYearAnomaly": 136.2,
-            "recent12MoAnomaly": -393.6,
-            "recent12MoPctAnomaly": -29.14
+            "recent12MoAnomaly": 362.2,
+            "recent12MoPctAnomaly": 26.82
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 76,
           "historicalMin": 1042.7,
           "historicalMax": 2538.2,
           "historicalMean": 1586.44
@@ -2813,10 +2813,10 @@
           "baseline2001_2010": {
             "mean": 1908.14,
             "latestYearAnomaly": 606.16,
-            "recent12MoAnomaly": 935.76,
-            "recent12MoPctAnomaly": 49.04
+            "recent12MoAnomaly": 714.06,
+            "recent12MoPctAnomaly": 37.42
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 76,
           "historicalMin": 1501.7,
           "historicalMax": 3593.6,
           "historicalMean": 2235.17
@@ -2835,8 +2835,8 @@
           "baseline2001_2010": {
             "mean": 39.16,
             "latestYearAnomaly": -0.93,
-            "recent12MoAnomaly": -12.2,
-            "recent12MoPctAnomaly": -31.16
+            "recent12MoAnomaly": -8.33,
+            "recent12MoPctAnomaly": -21.28
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.32,
@@ -2857,8 +2857,8 @@
           "baseline2001_2010": {
             "mean": 62.06,
             "latestYearAnomaly": 7.11,
-            "recent12MoAnomaly": 11.19,
-            "recent12MoPctAnomaly": 18.03
+            "recent12MoAnomaly": 9.86,
+            "recent12MoPctAnomaly": 15.89
           },
           "recent12MoPercentile": 96,
           "historicalMin": 58.67,
@@ -2886,10 +2886,10 @@
           "baseline2001_2010": {
             "mean": 888.49,
             "latestYearAnomaly": 321.51,
-            "recent12MoAnomaly": -472.09,
-            "recent12MoPctAnomaly": -53.13
+            "recent12MoAnomaly": 133.41,
+            "recent12MoPctAnomaly": 15.02
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 650.5,
           "historicalMax": 1377.5,
           "historicalMean": 992.31
@@ -2908,10 +2908,10 @@
           "baseline2001_2010": {
             "mean": 1261.77,
             "latestYearAnomaly": 526.23,
-            "recent12MoAnomaly": 449.63,
-            "recent12MoPctAnomaly": 35.63
+            "recent12MoAnomaly": 485.33,
+            "recent12MoPctAnomaly": 38.46
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 76,
           "historicalMin": 1027.2,
           "historicalMax": 2158.4,
           "historicalMean": 1457.86
@@ -2930,8 +2930,8 @@
           "baseline2001_2010": {
             "mean": 42.06,
             "latestYearAnomaly": 0.03,
-            "recent12MoAnomaly": -14.96,
-            "recent12MoPctAnomaly": -35.56
+            "recent12MoAnomaly": -9.95,
+            "recent12MoPctAnomaly": -23.65
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.52,
@@ -2952,10 +2952,10 @@
           "baseline2001_2010": {
             "mean": 60.36,
             "latestYearAnomaly": 9.56,
-            "recent12MoAnomaly": 8.81,
-            "recent12MoPctAnomaly": 14.6
+            "recent12MoAnomaly": 7.97,
+            "recent12MoPctAnomaly": 13.21
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 55.33,
           "historicalMax": 75.08,
           "historicalMean": 63.34
@@ -2981,10 +2981,10 @@
           "baseline2001_2010": {
             "mean": 1352.61,
             "latestYearAnomaly": 729.59,
-            "recent12MoAnomaly": -689.01,
-            "recent12MoPctAnomaly": -50.94
+            "recent12MoAnomaly": 360.19,
+            "recent12MoPctAnomaly": 26.63
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1080.4,
           "historicalMax": 3900.2,
           "historicalMean": 1731.8
@@ -3003,10 +3003,10 @@
           "baseline2001_2010": {
             "mean": 1944.12,
             "latestYearAnomaly": 1174.88,
-            "recent12MoAnomaly": 924.18,
-            "recent12MoPctAnomaly": 47.54
+            "recent12MoAnomaly": 777.08,
+            "recent12MoPctAnomaly": 39.97
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 68,
           "historicalMin": 1622.5,
           "historicalMax": 5646.8,
           "historicalMean": 2542.93
@@ -3025,8 +3025,8 @@
           "baseline2001_2010": {
             "mean": 38.16,
             "latestYearAnomaly": -0.36,
-            "recent12MoAnomaly": -10.6,
-            "recent12MoPctAnomaly": -27.77
+            "recent12MoAnomaly": -7.05,
+            "recent12MoPctAnomaly": -18.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.35,
@@ -3047,10 +3047,10 @@
           "baseline2001_2010": {
             "mean": 69.35,
             "latestYearAnomaly": 5.48,
-            "recent12MoAnomaly": 5.9,
-            "recent12MoPctAnomaly": 8.51
+            "recent12MoAnomaly": 5.32,
+            "recent12MoPctAnomaly": 7.67
           },
-          "recent12MoPercentile": 70,
+          "recent12MoPercentile": 60,
           "historicalMin": 64.75,
           "historicalMax": 84.75,
           "historicalMean": 72.63
@@ -3076,10 +3076,10 @@
           "baseline2001_2010": {
             "mean": 1350.6,
             "latestYearAnomaly": 136.2,
-            "recent12MoAnomaly": -393.6,
-            "recent12MoPctAnomaly": -29.14
+            "recent12MoAnomaly": 362.2,
+            "recent12MoPctAnomaly": 26.82
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 76,
           "historicalMin": 1042.7,
           "historicalMax": 2538.2,
           "historicalMean": 1586.44
@@ -3098,10 +3098,10 @@
           "baseline2001_2010": {
             "mean": 1908.14,
             "latestYearAnomaly": 606.16,
-            "recent12MoAnomaly": 935.76,
-            "recent12MoPctAnomaly": 49.04
+            "recent12MoAnomaly": 714.06,
+            "recent12MoPctAnomaly": 37.42
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 76,
           "historicalMin": 1501.7,
           "historicalMax": 3593.6,
           "historicalMean": 2235.17
@@ -3120,8 +3120,8 @@
           "baseline2001_2010": {
             "mean": 39.16,
             "latestYearAnomaly": -0.93,
-            "recent12MoAnomaly": -12.2,
-            "recent12MoPctAnomaly": -31.16
+            "recent12MoAnomaly": -8.33,
+            "recent12MoPctAnomaly": -21.28
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.32,
@@ -3142,8 +3142,8 @@
           "baseline2001_2010": {
             "mean": 62.06,
             "latestYearAnomaly": 7.11,
-            "recent12MoAnomaly": 11.19,
-            "recent12MoPctAnomaly": 18.03
+            "recent12MoAnomaly": 9.86,
+            "recent12MoPctAnomaly": 15.89
           },
           "recent12MoPercentile": 96,
           "historicalMin": 58.67,
@@ -3171,10 +3171,10 @@
           "baseline2001_2010": {
             "mean": 1148.02,
             "latestYearAnomaly": 599.78,
-            "recent12MoAnomaly": -577.92,
-            "recent12MoPctAnomaly": -50.34
+            "recent12MoAnomaly": 368.68,
+            "recent12MoPctAnomaly": 32.11
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 875.9,
           "historicalMax": 2920.5,
           "historicalMean": 1443.82
@@ -3193,10 +3193,10 @@
           "baseline2001_2010": {
             "mean": 1648.67,
             "latestYearAnomaly": 1005.43,
-            "recent12MoAnomaly": 848.83,
-            "recent12MoPctAnomaly": 51.49
+            "recent12MoAnomaly": 760.93,
+            "recent12MoPctAnomaly": 46.15
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 68,
           "historicalMin": 1368.9,
           "historicalMax": 4441.1,
           "historicalMean": 2148.64
@@ -3215,8 +3215,8 @@
           "baseline2001_2010": {
             "mean": 40.66,
             "latestYearAnomaly": -0.71,
-            "recent12MoAnomaly": -12.61,
-            "recent12MoPctAnomaly": -31.01
+            "recent12MoAnomaly": -8.25,
+            "recent12MoPctAnomaly": -20.29
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.87,
@@ -3237,10 +3237,10 @@
           "baseline2001_2010": {
             "mean": 67.58,
             "latestYearAnomaly": 7,
-            "recent12MoAnomaly": 7.75,
-            "recent12MoPctAnomaly": 11.46
+            "recent12MoAnomaly": 7,
+            "recent12MoPctAnomaly": 10.35
           },
-          "recent12MoPercentile": 80,
+          "recent12MoPercentile": 66,
           "historicalMin": 62.33,
           "historicalMax": 84.08,
           "historicalMean": 71.16
@@ -3266,10 +3266,10 @@
           "baseline2001_2010": {
             "mean": 952.87,
             "latestYearAnomaly": 502.63,
-            "recent12MoAnomaly": -406.17,
-            "recent12MoPctAnomaly": -42.63
+            "recent12MoAnomaly": 426.83,
+            "recent12MoPctAnomaly": 44.79
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 72,
           "historicalMin": 686.6,
           "historicalMax": 1989.7,
           "historicalMean": 1159.04
@@ -3288,8 +3288,8 @@
           "baseline2001_2010": {
             "mean": 1377.83,
             "latestYearAnomaly": 858.27,
-            "recent12MoAnomaly": 844.77,
-            "recent12MoPctAnomaly": 61.31
+            "recent12MoAnomaly": 830.57,
+            "recent12MoPctAnomaly": 60.28
           },
           "recent12MoPercentile": 76,
           "historicalMin": 1066.7,
@@ -3310,8 +3310,8 @@
           "baseline2001_2010": {
             "mean": 41.61,
             "latestYearAnomaly": -0.16,
-            "recent12MoAnomaly": -13.99,
-            "recent12MoPctAnomaly": -33.62
+            "recent12MoAnomaly": -9.36,
+            "recent12MoPctAnomaly": -22.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.04,
@@ -3332,10 +3332,10 @@
           "baseline2001_2010": {
             "mean": 65.23,
             "latestYearAnomaly": 10.1,
-            "recent12MoAnomaly": 10.77,
-            "recent12MoPctAnomaly": 16.51
+            "recent12MoAnomaly": 10.19,
+            "recent12MoPctAnomaly": 15.62
           },
-          "recent12MoPercentile": 90,
+          "recent12MoPercentile": 88,
           "historicalMin": 60.5,
           "historicalMax": 82.08,
           "historicalMean": 69.43
@@ -3361,10 +3361,10 @@
           "baseline2001_2010": {
             "mean": 1135.16,
             "latestYearAnomaly": 447.04,
-            "recent12MoAnomaly": -297.06,
-            "recent12MoPctAnomaly": -26.17
+            "recent12MoAnomaly": 479.74,
+            "recent12MoPctAnomaly": 42.26
           },
-          "recent12MoPercentile": 8,
+          "recent12MoPercentile": 84,
           "historicalMin": 812,
           "historicalMax": 2530.9,
           "historicalMean": 1308.24
@@ -3383,10 +3383,10 @@
           "baseline2001_2010": {
             "mean": 1680.87,
             "latestYearAnomaly": 781.13,
-            "recent12MoAnomaly": 957.43,
-            "recent12MoPctAnomaly": 56.96
+            "recent12MoAnomaly": 773.93,
+            "recent12MoPctAnomaly": 46.04
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1253.7,
           "historicalMax": 4046.6,
           "historicalMean": 2029.46
@@ -3405,8 +3405,8 @@
           "baseline2001_2010": {
             "mean": 39.94,
             "latestYearAnomaly": 0.34,
-            "recent12MoAnomaly": -12.5,
-            "recent12MoPctAnomaly": -31.3
+            "recent12MoAnomaly": -8.82,
+            "recent12MoPctAnomaly": -22.09
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.95,
@@ -3427,10 +3427,10 @@
           "baseline2001_2010": {
             "mean": 65.63,
             "latestYearAnomaly": 8.29,
-            "recent12MoAnomaly": 11.2,
-            "recent12MoPctAnomaly": 17.06
+            "recent12MoAnomaly": 9.7,
+            "recent12MoPctAnomaly": 14.78
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 84,
           "historicalMin": 57.58,
           "historicalMax": 81,
           "historicalMean": 68.86
@@ -3456,10 +3456,10 @@
           "baseline2001_2010": {
             "mean": 1603.03,
             "latestYearAnomaly": 539.77,
-            "recent12MoAnomaly": -194.03,
-            "recent12MoPctAnomaly": -12.1
+            "recent12MoAnomaly": 947.47,
+            "recent12MoPctAnomaly": 59.1
           },
-          "recent12MoPercentile": 8,
+          "recent12MoPercentile": 88,
           "historicalMin": 1288.7,
           "historicalMax": 3626.2,
           "historicalMean": 1966.67
@@ -3478,10 +3478,10 @@
           "baseline2001_2010": {
             "mean": 2556.62,
             "latestYearAnomaly": 1144.98,
-            "recent12MoAnomaly": 1511.98,
-            "recent12MoPctAnomaly": 59.14
+            "recent12MoAnomaly": 1185.78,
+            "recent12MoPctAnomaly": 46.38
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 72,
           "historicalMin": 1927.8,
           "historicalMax": 6185.5,
           "historicalMean": 3162.13
@@ -3500,8 +3500,8 @@
           "baseline2001_2010": {
             "mean": 36.97,
             "latestYearAnomaly": 0.09,
-            "recent12MoAnomaly": -8.84,
-            "recent12MoPctAnomaly": -23.92
+            "recent12MoAnomaly": -5.72,
+            "recent12MoPctAnomaly": -15.48
           },
           "recent12MoPercentile": 0,
           "historicalMin": 32.92,
@@ -3522,10 +3522,10 @@
           "baseline2001_2010": {
             "mean": 71.36,
             "latestYearAnomaly": 5.14,
-            "recent12MoAnomaly": 8.39,
-            "recent12MoPctAnomaly": 11.76
+            "recent12MoAnomaly": 7.06,
+            "recent12MoPctAnomaly": 9.9
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 67,
           "historicalMax": 86,
           "historicalMean": 74.43
@@ -3551,10 +3551,10 @@
           "baseline2001_2010": {
             "mean": 888.49,
             "latestYearAnomaly": 321.51,
-            "recent12MoAnomaly": -472.09,
-            "recent12MoPctAnomaly": -53.13
+            "recent12MoAnomaly": 133.41,
+            "recent12MoPctAnomaly": 15.02
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 650.5,
           "historicalMax": 1377.5,
           "historicalMean": 992.31
@@ -3573,10 +3573,10 @@
           "baseline2001_2010": {
             "mean": 1261.77,
             "latestYearAnomaly": 526.23,
-            "recent12MoAnomaly": 449.63,
-            "recent12MoPctAnomaly": 35.63
+            "recent12MoAnomaly": 485.33,
+            "recent12MoPctAnomaly": 38.46
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 76,
           "historicalMin": 1027.2,
           "historicalMax": 2158.4,
           "historicalMean": 1457.86
@@ -3595,8 +3595,8 @@
           "baseline2001_2010": {
             "mean": 42.06,
             "latestYearAnomaly": 0.03,
-            "recent12MoAnomaly": -14.96,
-            "recent12MoPctAnomaly": -35.56
+            "recent12MoAnomaly": -9.95,
+            "recent12MoPctAnomaly": -23.65
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.52,
@@ -3617,10 +3617,10 @@
           "baseline2001_2010": {
             "mean": 60.36,
             "latestYearAnomaly": 9.56,
-            "recent12MoAnomaly": 8.81,
-            "recent12MoPctAnomaly": 14.6
+            "recent12MoAnomaly": 7.97,
+            "recent12MoPctAnomaly": 13.21
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 55.33,
           "historicalMax": 75.08,
           "historicalMean": 63.34
@@ -3646,10 +3646,10 @@
           "baseline2001_2010": {
             "mean": 1272.39,
             "latestYearAnomaly": 500.01,
-            "recent12MoAnomaly": -519.69,
-            "recent12MoPctAnomaly": -40.84
+            "recent12MoAnomaly": 358.71,
+            "recent12MoPctAnomaly": 28.19
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 68,
           "historicalMin": 994,
           "historicalMax": 3214.9,
           "historicalMean": 1488.04
@@ -3668,10 +3668,10 @@
           "baseline2001_2010": {
             "mean": 1896.19,
             "latestYearAnomaly": 833.21,
-            "recent12MoAnomaly": 811.71,
-            "recent12MoPctAnomaly": 42.81
+            "recent12MoAnomaly": 623.71,
+            "recent12MoPctAnomaly": 32.89
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 64,
           "historicalMin": 1507.1,
           "historicalMax": 4914.5,
           "historicalMean": 2290.96
@@ -3690,8 +3690,8 @@
           "baseline2001_2010": {
             "mean": 38.73,
             "latestYearAnomaly": 0.02,
-            "recent12MoAnomaly": -10.92,
-            "recent12MoPctAnomaly": -28.19
+            "recent12MoAnomaly": -7.54,
+            "recent12MoPctAnomaly": -19.46
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.81,
@@ -3712,10 +3712,10 @@
           "baseline2001_2010": {
             "mean": 65.4,
             "latestYearAnomaly": 6.85,
-            "recent12MoAnomaly": 8.1,
-            "recent12MoPctAnomaly": 12.39
+            "recent12MoAnomaly": 6.85,
+            "recent12MoPctAnomaly": 10.47
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 58.58,
           "historicalMax": 82.75,
           "historicalMean": 68.58
@@ -3741,10 +3741,10 @@
           "baseline2001_2010": {
             "mean": 1399.09,
             "latestYearAnomaly": 448.91,
-            "recent12MoAnomaly": -203.99,
-            "recent12MoPctAnomaly": -14.58
+            "recent12MoAnomaly": 713.31,
+            "recent12MoPctAnomaly": 50.98
           },
-          "recent12MoPercentile": 12,
+          "recent12MoPercentile": 88,
           "historicalMin": 994.1,
           "historicalMax": 3214.4,
           "historicalMean": 1659.34
@@ -3763,10 +3763,10 @@
           "baseline2001_2010": {
             "mean": 2144.2,
             "latestYearAnomaly": 913.8,
-            "recent12MoAnomaly": 1193.6,
-            "recent12MoPctAnomaly": 55.67
+            "recent12MoAnomaly": 927.6,
+            "recent12MoPctAnomaly": 43.26
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1734.7,
           "historicalMax": 5259.9,
           "historicalMean": 2611.21
@@ -3785,8 +3785,8 @@
           "baseline2001_2010": {
             "mean": 38.95,
             "latestYearAnomaly": 0.3,
-            "recent12MoAnomaly": -10.82,
-            "recent12MoPctAnomaly": -27.77
+            "recent12MoAnomaly": -7.35,
+            "recent12MoPctAnomaly": -18.86
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.11,
@@ -3807,10 +3807,10 @@
           "baseline2001_2010": {
             "mean": 66.78,
             "latestYearAnomaly": 6.47,
-            "recent12MoAnomaly": 10.05,
-            "recent12MoPctAnomaly": 15.05
+            "recent12MoAnomaly": 8.14,
+            "recent12MoPctAnomaly": 12.19
           },
-          "recent12MoPercentile": 88,
+          "recent12MoPercentile": 80,
           "historicalMin": 61.67,
           "historicalMax": 82.58,
           "historicalMean": 69.71
@@ -3836,10 +3836,10 @@
           "baseline2001_2010": {
             "mean": 946.47,
             "latestYearAnomaly": 323.93,
-            "recent12MoAnomaly": -347.77,
-            "recent12MoPctAnomaly": -36.74
+            "recent12MoAnomaly": 156.83,
+            "recent12MoPctAnomaly": 16.57
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 64,
           "historicalMin": 743.1,
           "historicalMax": 1539.9,
           "historicalMean": 1051.83
@@ -3858,10 +3858,10 @@
           "baseline2001_2010": {
             "mean": 1334.68,
             "latestYearAnomaly": 588.02,
-            "recent12MoAnomaly": 552.82,
-            "recent12MoPctAnomaly": 41.42
+            "recent12MoAnomaly": 427.32,
+            "recent12MoPctAnomaly": 32.02
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 1116.7,
           "historicalMax": 2294.6,
           "historicalMean": 1512.04
@@ -3880,8 +3880,8 @@
           "baseline2001_2010": {
             "mean": 41.35,
             "latestYearAnomaly": -0.15,
-            "recent12MoAnomaly": -14.95,
-            "recent12MoPctAnomaly": -36.15
+            "recent12MoAnomaly": -10.43,
+            "recent12MoPctAnomaly": -25.22
           },
           "recent12MoPercentile": 0,
           "historicalMin": 36.88,
@@ -3902,8 +3902,8 @@
           "baseline2001_2010": {
             "mean": 61.81,
             "latestYearAnomaly": 10.11,
-            "recent12MoAnomaly": 12.11,
-            "recent12MoPctAnomaly": 19.59
+            "recent12MoAnomaly": 10.27,
+            "recent12MoPctAnomaly": 16.62
           },
           "recent12MoPercentile": 96,
           "historicalMin": 57.25,
@@ -3931,10 +3931,10 @@
           "baseline2001_2010": {
             "mean": 1003.88,
             "latestYearAnomaly": 562.42,
-            "recent12MoAnomaly": -529.78,
-            "recent12MoPctAnomaly": -52.77
+            "recent12MoAnomaly": 394.22,
+            "recent12MoPctAnomaly": 39.27
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 64,
           "historicalMin": 650.5,
           "historicalMax": 2231.2,
           "historicalMean": 1256.13
@@ -3953,10 +3953,10 @@
           "baseline2001_2010": {
             "mean": 1433.24,
             "latestYearAnomaly": 909.56,
-            "recent12MoAnomaly": 805.36,
-            "recent12MoPctAnomaly": 56.19
+            "recent12MoAnomaly": 812.36,
+            "recent12MoPctAnomaly": 56.68
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 76,
           "historicalMin": 1103.5,
           "historicalMax": 3482.9,
           "historicalMean": 1849.42
@@ -3975,8 +3975,8 @@
           "baseline2001_2010": {
             "mean": 41.76,
             "latestYearAnomaly": -0.29,
-            "recent12MoAnomaly": -13.51,
-            "recent12MoPctAnomaly": -32.35
+            "recent12MoAnomaly": -8.68,
+            "recent12MoPctAnomaly": -20.79
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.87,
@@ -3997,10 +3997,10 @@
           "baseline2001_2010": {
             "mean": 67.71,
             "latestYearAnomaly": 8.29,
-            "recent12MoAnomaly": 8.12,
-            "recent12MoPctAnomaly": 11.99
+            "recent12MoAnomaly": 7.62,
+            "recent12MoPctAnomaly": 11.26
           },
-          "recent12MoPercentile": 80,
+          "recent12MoPercentile": 72,
           "historicalMin": 62.42,
           "historicalMax": 83.25,
           "historicalMean": 71.35
@@ -4026,10 +4026,10 @@
           "baseline2001_2010": {
             "mean": 1272.39,
             "latestYearAnomaly": 500.01,
-            "recent12MoAnomaly": -519.69,
-            "recent12MoPctAnomaly": -40.84
+            "recent12MoAnomaly": 358.71,
+            "recent12MoPctAnomaly": 28.19
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 68,
           "historicalMin": 994,
           "historicalMax": 3214.9,
           "historicalMean": 1488.04
@@ -4048,10 +4048,10 @@
           "baseline2001_2010": {
             "mean": 1896.19,
             "latestYearAnomaly": 833.21,
-            "recent12MoAnomaly": 811.71,
-            "recent12MoPctAnomaly": 42.81
+            "recent12MoAnomaly": 623.71,
+            "recent12MoPctAnomaly": 32.89
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 64,
           "historicalMin": 1507.1,
           "historicalMax": 4914.5,
           "historicalMean": 2290.96
@@ -4070,8 +4070,8 @@
           "baseline2001_2010": {
             "mean": 38.73,
             "latestYearAnomaly": 0.02,
-            "recent12MoAnomaly": -10.92,
-            "recent12MoPctAnomaly": -28.19
+            "recent12MoAnomaly": -7.54,
+            "recent12MoPctAnomaly": -19.46
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.81,
@@ -4092,10 +4092,10 @@
           "baseline2001_2010": {
             "mean": 65.4,
             "latestYearAnomaly": 6.85,
-            "recent12MoAnomaly": 8.1,
-            "recent12MoPctAnomaly": 12.39
+            "recent12MoAnomaly": 6.85,
+            "recent12MoPctAnomaly": 10.47
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 58.58,
           "historicalMax": 82.75,
           "historicalMean": 68.58
@@ -4121,10 +4121,10 @@
           "baseline2001_2010": {
             "mean": 1261.67,
             "latestYearAnomaly": 408.43,
-            "recent12MoAnomaly": -308.57,
-            "recent12MoPctAnomaly": -24.46
+            "recent12MoAnomaly": 503.03,
+            "recent12MoPctAnomaly": 39.87
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 88,
           "historicalMin": 933.9,
           "historicalMax": 2881,
           "historicalMean": 1426.5
@@ -4143,10 +4143,10 @@
           "baseline2001_2010": {
             "mean": 1923.3,
             "latestYearAnomaly": 715.8,
-            "recent12MoAnomaly": 938.2,
-            "recent12MoPctAnomaly": 48.78
+            "recent12MoAnomaly": 702,
+            "recent12MoPctAnomaly": 36.5
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 1506,
           "historicalMax": 4630.6,
           "historicalMean": 2258.37
@@ -4165,8 +4165,8 @@
           "baseline2001_2010": {
             "mean": 39.13,
             "latestYearAnomaly": 0.47,
-            "recent12MoAnomaly": -11.03,
-            "recent12MoPctAnomaly": -28.19
+            "recent12MoAnomaly": -7.56,
+            "recent12MoPctAnomaly": -19.33
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.21,
@@ -4187,10 +4187,10 @@
           "baseline2001_2010": {
             "mean": 65.02,
             "latestYearAnomaly": 6.9,
-            "recent12MoAnomaly": 9.73,
-            "recent12MoPctAnomaly": 14.97
+            "recent12MoAnomaly": 7.9,
+            "recent12MoPctAnomaly": 12.16
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 58.25,
           "historicalMax": 81.67,
           "historicalMean": 67.93
@@ -4216,10 +4216,10 @@
           "baseline2001_2010": {
             "mean": 1028.46,
             "latestYearAnomaly": 423.74,
-            "recent12MoAnomaly": -302.66,
-            "recent12MoPctAnomaly": -29.43
+            "recent12MoAnomaly": 339.74,
+            "recent12MoPctAnomaly": 33.03
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 72,
           "historicalMin": 723.4,
           "historicalMax": 1839.3,
           "historicalMean": 1183.96
@@ -4238,10 +4238,10 @@
           "baseline2001_2010": {
             "mean": 1494.62,
             "latestYearAnomaly": 746.38,
-            "recent12MoAnomaly": 789.38,
-            "recent12MoPctAnomaly": 52.81
+            "recent12MoAnomaly": 649.38,
+            "recent12MoPctAnomaly": 43.45
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1155.4,
           "historicalMax": 2949.2,
           "historicalMean": 1785.43
@@ -4260,8 +4260,8 @@
           "baseline2001_2010": {
             "mean": 40.39,
             "latestYearAnomaly": 0.06,
-            "recent12MoAnomaly": -13.93,
-            "recent12MoPctAnomaly": -34.48
+            "recent12MoAnomaly": -9.86,
+            "recent12MoPctAnomaly": -24.41
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.95,
@@ -4282,8 +4282,8 @@
           "baseline2001_2010": {
             "mean": 62.66,
             "latestYearAnomaly": 10.42,
-            "recent12MoAnomaly": 12.92,
-            "recent12MoPctAnomaly": 20.62
+            "recent12MoAnomaly": 11.67,
+            "recent12MoPctAnomaly": 18.63
           },
           "recent12MoPercentile": 92,
           "historicalMin": 55.33,
@@ -4311,10 +4311,10 @@
           "baseline2001_2010": {
             "mean": 1525.18,
             "latestYearAnomaly": 427.82,
-            "recent12MoAnomaly": -264.98,
-            "recent12MoPctAnomaly": -17.37
+            "recent12MoAnomaly": 744.12,
+            "recent12MoPctAnomaly": 48.79
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 84,
           "historicalMin": 1122.5,
           "historicalMax": 3353.8,
           "historicalMean": 1873.24
@@ -4333,10 +4333,10 @@
           "baseline2001_2010": {
             "mean": 2348.24,
             "latestYearAnomaly": 991.56,
-            "recent12MoAnomaly": 1199.06,
-            "recent12MoPctAnomaly": 51.06
+            "recent12MoAnomaly": 935.46,
+            "recent12MoPctAnomaly": 39.84
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 64,
           "historicalMin": 1929.8,
           "historicalMax": 5436.8,
           "historicalMean": 2902.48
@@ -4355,8 +4355,8 @@
           "baseline2001_2010": {
             "mean": 37.71,
             "latestYearAnomaly": 0.11,
-            "recent12MoAnomaly": -9.85,
-            "recent12MoPctAnomaly": -26.13
+            "recent12MoAnomaly": -6.39,
+            "recent12MoPctAnomaly": -16.95
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.34,
@@ -4377,10 +4377,10 @@
           "baseline2001_2010": {
             "mean": 68.57,
             "latestYearAnomaly": 5.18,
-            "recent12MoAnomaly": 8.76,
-            "recent12MoPctAnomaly": 12.77
+            "recent12MoAnomaly": 7.1,
+            "recent12MoPctAnomaly": 10.35
           },
-          "recent12MoPercentile": 88,
+          "recent12MoPercentile": 80,
           "historicalMin": 63.58,
           "historicalMax": 82.75,
           "historicalMean": 71.22
@@ -4406,10 +4406,10 @@
           "baseline2001_2010": {
             "mean": 1244.52,
             "latestYearAnomaly": 328.48,
-            "recent12MoAnomaly": -364.12,
-            "recent12MoPctAnomaly": -29.26
+            "recent12MoAnomaly": 429.18,
+            "recent12MoPctAnomaly": 34.49
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 68,
           "historicalMin": 999.6,
           "historicalMax": 2668.4,
           "historicalMean": 1548.28
@@ -4428,10 +4428,10 @@
           "baseline2001_2010": {
             "mean": 1673.38,
             "latestYearAnomaly": 810.52,
-            "recent12MoAnomaly": 1082.42,
-            "recent12MoPctAnomaly": 64.68
+            "recent12MoAnomaly": 877.52,
+            "recent12MoPctAnomaly": 52.44
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 80,
           "historicalMin": 1386.1,
           "historicalMax": 3578.4,
           "historicalMean": 2076.11
@@ -4450,8 +4450,8 @@
           "baseline2001_2010": {
             "mean": 40.05,
             "latestYearAnomaly": -1.17,
-            "recent12MoAnomaly": -13.2,
-            "recent12MoPctAnomaly": -32.95
+            "recent12MoAnomaly": -9.41,
+            "recent12MoPctAnomaly": -23.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.88,
@@ -4472,8 +4472,8 @@
           "baseline2001_2010": {
             "mean": 60.59,
             "latestYearAnomaly": 10.24,
-            "recent12MoAnomaly": 15.08,
-            "recent12MoPctAnomaly": 24.88
+            "recent12MoAnomaly": 13.74,
+            "recent12MoPctAnomaly": 22.67
           },
           "recent12MoPercentile": 100,
           "historicalMin": 56.75,
@@ -4501,10 +4501,10 @@
           "baseline2001_2010": {
             "mean": 1494.13,
             "latestYearAnomaly": 1480.77,
-            "recent12MoAnomaly": -830.53,
-            "recent12MoPctAnomaly": -55.59
+            "recent12MoAnomaly": 813.57,
+            "recent12MoPctAnomaly": 54.45
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1002.7,
           "historicalMax": 5710.8,
           "historicalMean": 2397.57
@@ -4523,8 +4523,8 @@
           "baseline2001_2010": {
             "mean": 2069.76,
             "latestYearAnomaly": 2164.04,
-            "recent12MoAnomaly": 1736.54,
-            "recent12MoPctAnomaly": 83.9
+            "recent12MoAnomaly": 1579.14,
+            "recent12MoPctAnomaly": 76.3
           },
           "recent12MoPercentile": 72,
           "historicalMin": 1403.6,
@@ -4545,8 +4545,8 @@
           "baseline2001_2010": {
             "mean": 33.1,
             "latestYearAnomaly": -0.32,
-            "recent12MoAnomaly": -6.39,
-            "recent12MoPctAnomaly": -19.31
+            "recent12MoAnomaly": -5.07,
+            "recent12MoPctAnomaly": -15.32
           },
           "recent12MoPercentile": 0,
           "historicalMin": 30.69,
@@ -4567,8 +4567,8 @@
           "baseline2001_2010": {
             "mean": 68.64,
             "latestYearAnomaly": 7.19,
-            "recent12MoAnomaly": 7.11,
-            "recent12MoPctAnomaly": 10.35
+            "recent12MoAnomaly": 6.53,
+            "recent12MoPctAnomaly": 9.51
           },
           "recent12MoPercentile": 60,
           "historicalMin": 63.17,
@@ -4596,10 +4596,10 @@
           "baseline2001_2010": {
             "mean": 974.2,
             "latestYearAnomaly": 463.9,
-            "recent12MoAnomaly": -339.2,
-            "recent12MoPctAnomaly": -34.82
+            "recent12MoAnomaly": 375.8,
+            "recent12MoPctAnomaly": 38.58
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 72,
           "historicalMin": 744.9,
           "historicalMax": 1904.1,
           "historicalMean": 1150.61
@@ -4618,10 +4618,10 @@
           "baseline2001_2010": {
             "mean": 1415.27,
             "latestYearAnomaly": 783.73,
-            "recent12MoAnomaly": 817.63,
-            "recent12MoPctAnomaly": 57.77
+            "recent12MoAnomaly": 747.83,
+            "recent12MoPctAnomaly": 52.84
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1095.4,
           "historicalMax": 3094.4,
           "historicalMean": 1744.3
@@ -4640,8 +4640,8 @@
           "baseline2001_2010": {
             "mean": 40.95,
             "latestYearAnomaly": 0.01,
-            "recent12MoAnomaly": -13.98,
-            "recent12MoPctAnomaly": -34.14
+            "recent12MoAnomaly": -9.58,
+            "recent12MoPctAnomaly": -23.39
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.79,
@@ -4662,10 +4662,10 @@
           "baseline2001_2010": {
             "mean": 63.78,
             "latestYearAnomaly": 10.39,
-            "recent12MoAnomaly": 11.72,
-            "recent12MoPctAnomaly": 18.38
+            "recent12MoAnomaly": 10.8,
+            "recent12MoPctAnomaly": 16.94
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 84,
           "historicalMin": 56.92,
           "historicalMax": 80.58,
           "historicalMean": 67.67
@@ -4691,10 +4691,10 @@
           "baseline2001_2010": {
             "mean": 1312.21,
             "latestYearAnomaly": 426.49,
-            "recent12MoAnomaly": -475.21,
-            "recent12MoPctAnomaly": -36.21
+            "recent12MoAnomaly": 448.89,
+            "recent12MoPctAnomaly": 34.21
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1062,
           "historicalMax": 3062,
           "historicalMean": 1700.34
@@ -4713,10 +4713,10 @@
           "baseline2001_2010": {
             "mean": 1719.08,
             "latestYearAnomaly": 967.32,
-            "recent12MoAnomaly": 1308.02,
-            "recent12MoPctAnomaly": 76.09
+            "recent12MoAnomaly": 1099.42,
+            "recent12MoPctAnomaly": 63.95
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 80,
           "historicalMin": 1448.3,
           "historicalMax": 3892.9,
           "historicalMean": 2221.64
@@ -4735,8 +4735,8 @@
           "baseline2001_2010": {
             "mean": 39.13,
             "latestYearAnomaly": -1.57,
-            "recent12MoAnomaly": -12.65,
-            "recent12MoPctAnomaly": -32.33
+            "recent12MoAnomaly": -8.6,
+            "recent12MoPctAnomaly": -21.98
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.87,
@@ -4757,8 +4757,8 @@
           "baseline2001_2010": {
             "mean": 57.18,
             "latestYearAnomaly": 11.82,
-            "recent12MoAnomaly": 15.9,
-            "recent12MoPctAnomaly": 27.8
+            "recent12MoAnomaly": 14.99,
+            "recent12MoPctAnomaly": 26.21
           },
           "recent12MoPercentile": 100,
           "historicalMin": 53.92,
@@ -4786,10 +4786,10 @@
           "baseline2001_2010": {
             "mean": 1595.2,
             "latestYearAnomaly": 2098.2,
-            "recent12MoAnomaly": -865.4,
-            "recent12MoPctAnomaly": -54.25
+            "recent12MoAnomaly": 1205.9,
+            "recent12MoPctAnomaly": 75.6
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 1127,
           "historicalMax": 6489.5,
           "historicalMean": 3059.42
@@ -4808,8 +4808,8 @@
           "baseline2001_2010": {
             "mean": 2188.4,
             "latestYearAnomaly": 3106.1,
-            "recent12MoAnomaly": 2444.4,
-            "recent12MoPctAnomaly": 111.7
+            "recent12MoAnomaly": 2255.2,
+            "recent12MoPctAnomaly": 103.05
           },
           "recent12MoPercentile": 60,
           "historicalMin": 1601.6,
@@ -4830,8 +4830,8 @@
           "baseline2001_2010": {
             "mean": 33.82,
             "latestYearAnomaly": -0.28,
-            "recent12MoAnomaly": -6.93,
-            "recent12MoPctAnomaly": -20.48
+            "recent12MoAnomaly": -4.89,
+            "recent12MoPctAnomaly": -14.45
           },
           "recent12MoPercentile": 0,
           "historicalMin": 31.34,
@@ -4852,8 +4852,8 @@
           "baseline2001_2010": {
             "mean": 78.82,
             "latestYearAnomaly": 5.1,
-            "recent12MoAnomaly": 4.68,
-            "recent12MoPctAnomaly": 5.94
+            "recent12MoAnomaly": 4.35,
+            "recent12MoPctAnomaly": 5.52
           },
           "recent12MoPercentile": 60,
           "historicalMin": 76.58,
@@ -4881,10 +4881,10 @@
           "baseline2001_2010": {
             "mean": 1222.46,
             "latestYearAnomaly": 851.14,
-            "recent12MoAnomaly": -698.46,
-            "recent12MoPctAnomaly": -57.14
+            "recent12MoAnomaly": 398.04,
+            "recent12MoPctAnomaly": 32.56
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 60,
           "historicalMin": 892.6,
           "historicalMax": 3515.8,
           "historicalMean": 1705.06
@@ -4903,10 +4903,10 @@
           "baseline2001_2010": {
             "mean": 1709.26,
             "latestYearAnomaly": 1303.54,
-            "recent12MoAnomaly": 966.44,
-            "recent12MoPctAnomaly": 56.54
+            "recent12MoAnomaly": 873.34,
+            "recent12MoPctAnomaly": 51.09
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 1374.4,
           "historicalMax": 5083.7,
           "historicalMean": 2432.21
@@ -4925,8 +4925,8 @@
           "baseline2001_2010": {
             "mean": 39.75,
             "latestYearAnomaly": -0.75,
-            "recent12MoAnomaly": -11.21,
-            "recent12MoPctAnomaly": -28.2
+            "recent12MoAnomaly": -6.99,
+            "recent12MoPctAnomaly": -17.59
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.47,
@@ -4947,10 +4947,10 @@
           "baseline2001_2010": {
             "mean": 72.29,
             "latestYearAnomaly": 4.79,
-            "recent12MoAnomaly": 5.04,
-            "recent12MoPctAnomaly": 6.97
+            "recent12MoAnomaly": 4.46,
+            "recent12MoPctAnomaly": 6.17
           },
-          "recent12MoPercentile": 68,
+          "recent12MoPercentile": 60,
           "historicalMin": 68.08,
           "historicalMax": 85.5,
           "historicalMean": 75.16
@@ -4976,10 +4976,10 @@
           "baseline2001_2010": {
             "mean": 952.87,
             "latestYearAnomaly": 502.63,
-            "recent12MoAnomaly": -406.17,
-            "recent12MoPctAnomaly": -42.63
+            "recent12MoAnomaly": 426.83,
+            "recent12MoPctAnomaly": 44.79
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 72,
           "historicalMin": 686.6,
           "historicalMax": 1989.7,
           "historicalMean": 1159.04
@@ -4998,8 +4998,8 @@
           "baseline2001_2010": {
             "mean": 1377.83,
             "latestYearAnomaly": 858.27,
-            "recent12MoAnomaly": 844.77,
-            "recent12MoPctAnomaly": 61.31
+            "recent12MoAnomaly": 830.57,
+            "recent12MoPctAnomaly": 60.28
           },
           "recent12MoPercentile": 76,
           "historicalMin": 1066.7,
@@ -5020,8 +5020,8 @@
           "baseline2001_2010": {
             "mean": 41.61,
             "latestYearAnomaly": -0.16,
-            "recent12MoAnomaly": -13.99,
-            "recent12MoPctAnomaly": -33.62
+            "recent12MoAnomaly": -9.36,
+            "recent12MoPctAnomaly": -22.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.04,
@@ -5042,10 +5042,10 @@
           "baseline2001_2010": {
             "mean": 65.23,
             "latestYearAnomaly": 10.1,
-            "recent12MoAnomaly": 10.77,
-            "recent12MoPctAnomaly": 16.51
+            "recent12MoAnomaly": 10.19,
+            "recent12MoPctAnomaly": 15.62
           },
-          "recent12MoPercentile": 90,
+          "recent12MoPercentile": 88,
           "historicalMin": 60.5,
           "historicalMax": 82.08,
           "historicalMean": 69.43
@@ -5071,10 +5071,10 @@
           "baseline2001_2010": {
             "mean": 898.14,
             "latestYearAnomaly": 335.66,
-            "recent12MoAnomaly": -429.24,
-            "recent12MoPctAnomaly": -47.79
+            "recent12MoAnomaly": 80.96,
+            "recent12MoPctAnomaly": 9.01
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 52,
           "historicalMin": 692.2,
           "historicalMax": 1335.1,
           "historicalMean": 989.87
@@ -5093,8 +5093,8 @@
           "baseline2001_2010": {
             "mean": 1275.71,
             "latestYearAnomaly": 551.59,
-            "recent12MoAnomaly": 448.59,
-            "recent12MoPctAnomaly": 35.16
+            "recent12MoAnomaly": 408.89,
+            "recent12MoPctAnomaly": 32.05
           },
           "recent12MoPercentile": 80,
           "historicalMin": 1015.3,
@@ -5115,8 +5115,8 @@
           "baseline2001_2010": {
             "mean": 41.69,
             "latestYearAnomaly": 0,
-            "recent12MoAnomaly": -15.21,
-            "recent12MoPctAnomaly": -36.48
+            "recent12MoAnomaly": -10.43,
+            "recent12MoPctAnomaly": -25.02
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37,
@@ -5137,10 +5137,10 @@
           "baseline2001_2010": {
             "mean": 59.82,
             "latestYearAnomaly": 10.26,
-            "recent12MoAnomaly": 10.26,
-            "recent12MoPctAnomaly": 17.16
+            "recent12MoAnomaly": 8.85,
+            "recent12MoPctAnomaly": 14.8
           },
-          "recent12MoPercentile": 90,
+          "recent12MoPercentile": 80,
           "historicalMin": 53.92,
           "historicalMax": 75.67,
           "historicalMean": 62.71
@@ -5166,10 +5166,10 @@
           "baseline2001_2010": {
             "mean": 1134.11,
             "latestYearAnomaly": 1051.39,
-            "recent12MoAnomaly": -491.91,
-            "recent12MoPctAnomaly": -43.37
+            "recent12MoAnomaly": 672.79,
+            "recent12MoPctAnomaly": 59.32
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 64,
           "historicalMin": 649.3,
           "historicalMax": 4071.6,
           "historicalMean": 1701.36
@@ -5188,10 +5188,10 @@
           "baseline2001_2010": {
             "mean": 1636.08,
             "latestYearAnomaly": 1596.42,
-            "recent12MoAnomaly": 1340.82,
-            "recent12MoPctAnomaly": 81.95
+            "recent12MoAnomaly": 1240.32,
+            "recent12MoPctAnomaly": 75.81
           },
-          "recent12MoPercentile": 76,
+          "recent12MoPercentile": 72,
           "historicalMin": 951.4,
           "historicalMax": 5523.7,
           "historicalMean": 2411.69
@@ -5210,8 +5210,8 @@
           "baseline2001_2010": {
             "mean": 37.17,
             "latestYearAnomaly": -0.96,
-            "recent12MoAnomaly": -7.45,
-            "recent12MoPctAnomaly": -20.05
+            "recent12MoAnomaly": -5.39,
+            "recent12MoPctAnomaly": -14.51
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.3,
@@ -5232,8 +5232,8 @@
           "baseline2001_2010": {
             "mean": 58.38,
             "latestYearAnomaly": 11.45,
-            "recent12MoAnomaly": 10.95,
-            "recent12MoPctAnomaly": 18.75
+            "recent12MoAnomaly": 10.45,
+            "recent12MoPctAnomaly": 17.89
           },
           "recent12MoPercentile": 72,
           "historicalMin": 48.58,
@@ -5261,10 +5261,10 @@
           "baseline2001_2010": {
             "mean": 1236.21,
             "latestYearAnomaly": 189.69,
-            "recent12MoAnomaly": -287.11,
-            "recent12MoPctAnomaly": -23.23
+            "recent12MoAnomaly": 352.89,
+            "recent12MoPctAnomaly": 28.55
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 80,
           "historicalMin": 925.7,
           "historicalMax": 2222.5,
           "historicalMean": 1402.69
@@ -5283,10 +5283,10 @@
           "baseline2001_2010": {
             "mean": 1779.24,
             "latestYearAnomaly": 609.36,
-            "recent12MoAnomaly": 786.76,
-            "recent12MoPctAnomaly": 44.22
+            "recent12MoAnomaly": 581.36,
+            "recent12MoPctAnomaly": 32.67
           },
-          "recent12MoPercentile": 88,
+          "recent12MoPercentile": 76,
           "historicalMin": 1402.9,
           "historicalMax": 3230.6,
           "historicalMean": 2039.92
@@ -5305,8 +5305,8 @@
           "baseline2001_2010": {
             "mean": 39.54,
             "latestYearAnomaly": -0.63,
-            "recent12MoAnomaly": -12.56,
-            "recent12MoPctAnomaly": -31.77
+            "recent12MoAnomaly": -8.96,
+            "recent12MoPctAnomaly": -22.66
           },
           "recent12MoPercentile": 0,
           "historicalMin": 35.01,
@@ -5327,10 +5327,10 @@
           "baseline2001_2010": {
             "mean": 63.33,
             "latestYearAnomaly": 7.75,
-            "recent12MoAnomaly": 11.67,
-            "recent12MoPctAnomaly": 18.43
+            "recent12MoAnomaly": 9.75,
+            "recent12MoPctAnomaly": 15.4
           },
-          "recent12MoPercentile": 96,
+          "recent12MoPercentile": 92,
           "historicalMin": 59.67,
           "historicalMax": 76.92,
           "historicalMean": 66.09
@@ -5356,10 +5356,10 @@
           "baseline2001_2010": {
             "mean": 1107.28,
             "latestYearAnomaly": 650.02,
-            "recent12MoAnomaly": -681.38,
-            "recent12MoPctAnomaly": -61.54
+            "recent12MoAnomaly": 291.52,
+            "recent12MoPctAnomaly": 26.33
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 52,
           "historicalMin": 751,
           "historicalMax": 2586.2,
           "historicalMean": 1425.32
@@ -5378,8 +5378,8 @@
           "baseline2001_2010": {
             "mean": 1553.19,
             "latestYearAnomaly": 960.91,
-            "recent12MoAnomaly": 743.81,
-            "recent12MoPctAnomaly": 47.89
+            "recent12MoAnomaly": 723.81,
+            "recent12MoPctAnomaly": 46.6
           },
           "recent12MoPercentile": 68,
           "historicalMin": 1231.4,
@@ -5400,8 +5400,8 @@
           "baseline2001_2010": {
             "mean": 40.71,
             "latestYearAnomaly": -0.43,
-            "recent12MoAnomaly": -11.55,
-            "recent12MoPctAnomaly": -28.37
+            "recent12MoAnomaly": -7.15,
+            "recent12MoPctAnomaly": -17.56
           },
           "recent12MoPercentile": 0,
           "historicalMin": 37.68,
@@ -5422,10 +5422,10 @@
           "baseline2001_2010": {
             "mean": 76.47,
             "latestYearAnomaly": 3.61,
-            "recent12MoAnomaly": 3.53,
-            "recent12MoPctAnomaly": 4.62
+            "recent12MoAnomaly": 3.03,
+            "recent12MoPctAnomaly": 3.97
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 60,
           "historicalMin": 73,
           "historicalMax": 85.42,
           "historicalMean": 78.15
@@ -5451,10 +5451,10 @@
           "baseline2001_2010": {
             "mean": 1352.61,
             "latestYearAnomaly": 729.59,
-            "recent12MoAnomaly": -689.01,
-            "recent12MoPctAnomaly": -50.94
+            "recent12MoAnomaly": 360.19,
+            "recent12MoPctAnomaly": 26.63
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 56,
           "historicalMin": 1080.4,
           "historicalMax": 3900.2,
           "historicalMean": 1731.8
@@ -5473,10 +5473,10 @@
           "baseline2001_2010": {
             "mean": 1944.12,
             "latestYearAnomaly": 1174.88,
-            "recent12MoAnomaly": 924.18,
-            "recent12MoPctAnomaly": 47.54
+            "recent12MoAnomaly": 777.08,
+            "recent12MoPctAnomaly": 39.97
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 68,
           "historicalMin": 1622.5,
           "historicalMax": 5646.8,
           "historicalMean": 2542.93
@@ -5495,8 +5495,8 @@
           "baseline2001_2010": {
             "mean": 38.16,
             "latestYearAnomaly": -0.36,
-            "recent12MoAnomaly": -10.6,
-            "recent12MoPctAnomaly": -27.77
+            "recent12MoAnomaly": -7.05,
+            "recent12MoPctAnomaly": -18.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 33.35,
@@ -5517,10 +5517,10 @@
           "baseline2001_2010": {
             "mean": 69.35,
             "latestYearAnomaly": 5.48,
-            "recent12MoAnomaly": 5.9,
-            "recent12MoPctAnomaly": 8.51
+            "recent12MoAnomaly": 5.32,
+            "recent12MoPctAnomaly": 7.67
           },
-          "recent12MoPercentile": 70,
+          "recent12MoPercentile": 60,
           "historicalMin": 64.75,
           "historicalMax": 84.75,
           "historicalMean": 72.63
@@ -5546,10 +5546,10 @@
           "baseline2001_2010": {
             "mean": 1293.98,
             "latestYearAnomaly": 300.02,
-            "recent12MoAnomaly": -255.78,
-            "recent12MoPctAnomaly": -19.77
+            "recent12MoAnomaly": 469.22,
+            "recent12MoPctAnomaly": 36.26
           },
-          "recent12MoPercentile": 8,
+          "recent12MoPercentile": 84,
           "historicalMin": 899.9,
           "historicalMax": 2435.8,
           "historicalMean": 1490.5
@@ -5568,10 +5568,10 @@
           "baseline2001_2010": {
             "mean": 1926.66,
             "latestYearAnomaly": 719.84,
-            "recent12MoAnomaly": 884.54,
-            "recent12MoPctAnomaly": 45.91
+            "recent12MoAnomaly": 659.84,
+            "recent12MoPctAnomaly": 34.25
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1530.8,
           "historicalMax": 3899.1,
           "historicalMean": 2275.24
@@ -5590,8 +5590,8 @@
           "baseline2001_2010": {
             "mean": 38.86,
             "latestYearAnomaly": -0.18,
-            "recent12MoAnomaly": -11.56,
-            "recent12MoPctAnomaly": -29.76
+            "recent12MoAnomaly": -8.03,
+            "recent12MoPctAnomaly": -20.67
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.41,
@@ -5612,10 +5612,10 @@
           "baseline2001_2010": {
             "mean": 64.72,
             "latestYearAnomaly": 7.45,
-            "recent12MoAnomaly": 11.11,
-            "recent12MoPctAnomaly": 17.16
+            "recent12MoAnomaly": 9.11,
+            "recent12MoPctAnomaly": 14.07
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 88,
           "historicalMin": 59.75,
           "historicalMax": 78.92,
           "historicalMean": 67.62
@@ -5641,10 +5641,10 @@
           "baseline2001_2010": {
             "mean": 1028.46,
             "latestYearAnomaly": 423.74,
-            "recent12MoAnomaly": -302.66,
-            "recent12MoPctAnomaly": -29.43
+            "recent12MoAnomaly": 339.74,
+            "recent12MoPctAnomaly": 33.03
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 72,
           "historicalMin": 723.4,
           "historicalMax": 1839.3,
           "historicalMean": 1183.96
@@ -5663,10 +5663,10 @@
           "baseline2001_2010": {
             "mean": 1494.62,
             "latestYearAnomaly": 746.38,
-            "recent12MoAnomaly": 789.38,
-            "recent12MoPctAnomaly": 52.81
+            "recent12MoAnomaly": 649.38,
+            "recent12MoPctAnomaly": 43.45
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 80,
           "historicalMin": 1155.4,
           "historicalMax": 2949.2,
           "historicalMean": 1785.43
@@ -5685,8 +5685,8 @@
           "baseline2001_2010": {
             "mean": 40.39,
             "latestYearAnomaly": 0.06,
-            "recent12MoAnomaly": -13.93,
-            "recent12MoPctAnomaly": -34.48
+            "recent12MoAnomaly": -9.86,
+            "recent12MoPctAnomaly": -24.41
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.95,
@@ -5707,8 +5707,8 @@
           "baseline2001_2010": {
             "mean": 62.66,
             "latestYearAnomaly": 10.42,
-            "recent12MoAnomaly": 12.92,
-            "recent12MoPctAnomaly": 20.62
+            "recent12MoAnomaly": 11.67,
+            "recent12MoPctAnomaly": 18.63
           },
           "recent12MoPercentile": 92,
           "historicalMin": 55.33,
@@ -5736,10 +5736,10 @@
           "baseline2001_2010": {
             "mean": 1845.54,
             "latestYearAnomaly": 750.86,
-            "recent12MoAnomaly": -360.34,
-            "recent12MoPctAnomaly": -19.52
+            "recent12MoAnomaly": 1224.36,
+            "recent12MoPctAnomaly": 66.34
           },
-          "recent12MoPercentile": 4,
+          "recent12MoPercentile": 80,
           "historicalMin": 1479.5,
           "historicalMax": 4379.3,
           "historicalMean": 2464.2
@@ -5758,10 +5758,10 @@
           "baseline2001_2010": {
             "mean": 2915.83,
             "latestYearAnomaly": 1630.27,
-            "recent12MoAnomaly": 1874.87,
-            "recent12MoPctAnomaly": 64.3
+            "recent12MoAnomaly": 1510.67,
+            "recent12MoPctAnomaly": 51.81
           },
-          "recent12MoPercentile": 76,
+          "recent12MoPercentile": 64,
           "historicalMin": 2307,
           "historicalMax": 7157,
           "historicalMean": 3827.96
@@ -5780,8 +5780,8 @@
           "baseline2001_2010": {
             "mean": 35.67,
             "latestYearAnomaly": 0.04,
-            "recent12MoAnomaly": -8.2,
-            "recent12MoPctAnomaly": -23
+            "recent12MoAnomaly": -5.88,
+            "recent12MoPctAnomaly": -16.49
           },
           "recent12MoPercentile": 0,
           "historicalMin": 31.78,
@@ -5802,10 +5802,10 @@
           "baseline2001_2010": {
             "mean": 73.09,
             "latestYearAnomaly": 4.83,
-            "recent12MoAnomaly": 7.41,
-            "recent12MoPctAnomaly": 10.14
+            "recent12MoAnomaly": 6.16,
+            "recent12MoPctAnomaly": 8.42
           },
-          "recent12MoPercentile": 80,
+          "recent12MoPercentile": 76,
           "historicalMin": 68.42,
           "historicalMax": 86.25,
           "historicalMean": 75.79
@@ -5831,10 +5831,10 @@
           "baseline2001_2010": {
             "mean": 1891.67,
             "latestYearAnomaly": 775.73,
-            "recent12MoAnomaly": -379.37,
-            "recent12MoPctAnomaly": -20.05
+            "recent12MoAnomaly": 1263.93,
+            "recent12MoPctAnomaly": 66.82
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 80,
           "historicalMin": 1574.5,
           "historicalMax": 4460.5,
           "historicalMean": 2540.71
@@ -5853,10 +5853,10 @@
           "baseline2001_2010": {
             "mean": 3012.43,
             "latestYearAnomaly": 1673.87,
-            "recent12MoAnomaly": 1914.47,
-            "recent12MoPctAnomaly": 63.55
+            "recent12MoAnomaly": 1541.07,
+            "recent12MoPctAnomaly": 51.16
           },
-          "recent12MoPercentile": 72,
+          "recent12MoPercentile": 64,
           "historicalMin": 2381.4,
           "historicalMax": 7298,
           "historicalMean": 3956
@@ -5875,8 +5875,8 @@
           "baseline2001_2010": {
             "mean": 34.6,
             "latestYearAnomaly": -0.74,
-            "recent12MoAnomaly": -6.84,
-            "recent12MoPctAnomaly": -19.76
+            "recent12MoAnomaly": -6.04,
+            "recent12MoPctAnomaly": -17.44
           },
           "recent12MoPercentile": 0,
           "historicalMin": 32.07,
@@ -5897,8 +5897,8 @@
           "baseline2001_2010": {
             "mean": 75.43,
             "latestYearAnomaly": 4.74,
-            "recent12MoAnomaly": 7.4,
-            "recent12MoPctAnomaly": 9.82
+            "recent12MoAnomaly": 6.24,
+            "recent12MoPctAnomaly": 8.28
           },
           "recent12MoPercentile": 80,
           "historicalMin": 71.42,
@@ -5926,10 +5926,10 @@
           "baseline2001_2010": {
             "mean": 1207.79,
             "latestYearAnomaly": 414.21,
-            "recent12MoAnomaly": -222.59,
-            "recent12MoPctAnomaly": -18.43
+            "recent12MoAnomaly": 523.91,
+            "recent12MoPctAnomaly": 43.38
           },
-          "recent12MoPercentile": 12,
+          "recent12MoPercentile": 88,
           "historicalMin": 803.6,
           "historicalMax": 2585.5,
           "historicalMean": 1400.45
@@ -5948,10 +5948,10 @@
           "baseline2001_2010": {
             "mean": 1793.8,
             "latestYearAnomaly": 792.1,
-            "recent12MoAnomaly": 990.6,
-            "recent12MoPctAnomaly": 55.22
+            "recent12MoAnomaly": 775.2,
+            "recent12MoPctAnomaly": 43.22
           },
-          "recent12MoPercentile": 84,
+          "recent12MoPercentile": 76,
           "historicalMin": 1357.1,
           "historicalMax": 4159.1,
           "historicalMean": 2162.39
@@ -5970,8 +5970,8 @@
           "baseline2001_2010": {
             "mean": 39.54,
             "latestYearAnomaly": 0.14,
-            "recent12MoAnomaly": -12.49,
-            "recent12MoPctAnomaly": -31.58
+            "recent12MoAnomaly": -8.92,
+            "recent12MoPctAnomaly": -22.55
           },
           "recent12MoPercentile": 0,
           "historicalMin": 34.39,
@@ -5992,10 +5992,10 @@
           "baseline2001_2010": {
             "mean": 64.11,
             "latestYearAnomaly": 8.72,
-            "recent12MoAnomaly": 12.47,
-            "recent12MoPctAnomaly": 19.45
+            "recent12MoAnomaly": 10.64,
+            "recent12MoPctAnomaly": 16.6
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 86,
           "historicalMin": 56.5,
           "historicalMax": 80.17,
           "historicalMean": 67.43
@@ -6021,10 +6021,10 @@
           "baseline2001_2010": {
             "mean": 1200.78,
             "latestYearAnomaly": 64.32,
-            "recent12MoAnomaly": -611.48,
-            "recent12MoPctAnomaly": -50.92
+            "recent12MoAnomaly": 7.72,
+            "recent12MoPctAnomaly": 0.64
           },
-          "recent12MoPercentile": 0,
+          "recent12MoPercentile": 32,
           "historicalMin": 945.7,
           "historicalMax": 2219.9,
           "historicalMean": 1353.02
@@ -6043,10 +6043,10 @@
           "baseline2001_2010": {
             "mean": 1578.83,
             "latestYearAnomaly": 318.27,
-            "recent12MoAnomaly": 493.27,
-            "recent12MoPctAnomaly": 31.24
+            "recent12MoAnomaly": 302.97,
+            "recent12MoPctAnomaly": 19.19
           },
-          "recent12MoPercentile": 92,
+          "recent12MoPercentile": 64,
           "historicalMin": 1349.7,
           "historicalMax": 2883.1,
           "historicalMean": 1771.47
@@ -6065,8 +6065,8 @@
           "baseline2001_2010": {
             "mean": 40.45,
             "latestYearAnomaly": -0.02,
-            "recent12MoAnomaly": -13.75,
-            "recent12MoPctAnomaly": -33.99
+            "recent12MoAnomaly": -9.28,
+            "recent12MoPctAnomaly": -22.94
           },
           "recent12MoPercentile": 0,
           "historicalMin": 36.93,
@@ -6087,10 +6087,10 @@
           "baseline2001_2010": {
             "mean": 59.36,
             "latestYearAnomaly": 5.22,
-            "recent12MoAnomaly": 10.06,
-            "recent12MoPctAnomaly": 16.95
+            "recent12MoAnomaly": 8.22,
+            "recent12MoPctAnomaly": 13.85
           },
-          "recent12MoPercentile": 96,
+          "recent12MoPercentile": 88,
           "historicalMin": 55.33,
           "historicalMax": 71.25,
           "historicalMean": 61.57
@@ -6104,28 +6104,28 @@
       "significantTrendsCount": 63,
       "increasingCount": 63,
       "decreasingCount": 0,
-      "meanRecentAnomalyVsBaseline": -500.01
+      "meanRecentAnomalyVsBaseline": 470.99
     },
     "rain": {
       "meanSlopePerDecade": 613.94,
       "significantTrendsCount": 63,
       "increasingCount": 63,
       "decreasingCount": 0,
-      "meanRecentAnomalyVsBaseline": 1007.88
+      "meanRecentAnomalyVsBaseline": 859.3
     },
     "heat": {
       "meanSlopePerDecade": -0.27,
       "significantTrendsCount": 2,
       "increasingCount": 0,
       "decreasingCount": 2,
-      "meanRecentAnomalyVsBaseline": -11.52
+      "meanRecentAnomalyVsBaseline": -7.84
     },
     "wet": {
       "meanSlopePerDecade": 4.38,
       "significantTrendsCount": 63,
       "increasingCount": 63,
       "decreasingCount": 0,
-      "meanRecentAnomalyVsBaseline": 8.88
+      "meanRecentAnomalyVsBaseline": 7.79
     }
   }
 }
